@@ -1,0 +1,260 @@
+{
+  "kb_version": "2.0.0",
+  "last_updated": "2026-12-19",
+  "profile": {
+    "full_name": "Michael Sheinberg",
+    "preferred_name": "Michael",
+    "title": "Product Designer",
+    "secondary_title": "AI Builder",
+    "title_usage_note": "Michael presents himself as a Product Designer and AI Builder (since 2026-12; his CV and LinkedIn still say 'AI-Native Builder', which is the same positioning under its earlier name). The two are not equal in track record: Product Design is his professional discipline, with professional experience at Yuvital, and AI Building is demonstrated by a live product, MichaeLLM. Never present him as a software engineer, a senior or full-stack engineer, a frontend developer, a machine learning engineer or an AI engineer.",
+    "specialization": "Product Designer and AI Builder, working across UX, UI, product thinking, and interactive prototyping to turn complex requirements into clear, usable experiences, and taking product ideas to working software with AI-assisted development.",
+    "bio_short": "Michael is a Product Designer and AI Builder, focused on turning complex requirements into clear, usable experiences. He works across UX, UI, product thinking, and interactive prototyping to move ideas closer to real products. His professional product design experience comes from Yuvital, a B2B2C wellness product company building white-label mobile apps, where he delivered end-to-end design as part of a small product team: user journeys, information architecture, key flows, high-precision UI, and developer-ready specs. Before that he taught multimedia at Onn School, creating accessible creative technology experiences for students with cerebral palsy and complex disabilities, and using AI tools to increase independence and participation.",
+    "bio_tone_note": "Keep responses human, grounded, and professional. Do not overhype. Specificity is the strength, not seniority language."
+  },
+  "positioning": {
+    "usage_note": "Use this section for questions about what kind of designer Michael is, what AI Builder (formerly AI-Native Builder) means, what makes him different, and where he sits between design and engineering. It is the definitive framing. Do not improvise a different one.",
+    "headline": "Product Designer and AI Builder",
+    "two_sides": {
+      "usage_note": "The portfolio shows Michael's work on two sides, matching the homepage's Designed and Built categories (see the PORTFOLIO CATALOG). Name a capability only with the project that demonstrates it, from the evidence lists below and the project files. Never add a capability to a project that does not show it, and never present a list item as more than its evidence supports.",
+      "product_design": {
+        "capabilities": [
+          "Product thinking",
+          "UX research",
+          "User flows",
+          "Information architecture",
+          "Interaction design",
+          "UI design",
+          "Prototyping",
+          "Complex systems",
+          "Design decisions and tradeoffs"
+        ],
+        "evidence": "Professional: about one year as a Product Designer at Yuvital (end-to-end design in a small product team, under NDA). Portfolio: Tripair (UX research, audience definition, user flows, UI), Stockvolution (product thinking and flows on an inherited product, under hackathon constraints), InnoPark (information architecture and complex multi-role systems), and the product and interaction design of MichaeLLM and of Product Design Copilot (a screenshot-first review experience whose every point states its basis and cites its source)."
+      },
+      "ai_building": {
+        "capabilities": [
+          "AI-assisted product development",
+          "AI agents and conversational experiences",
+          "Prompt engineering",
+          "Knowledge base architecture",
+          "API integrations",
+          "Automation",
+          "AI-assisted coding",
+          "Connecting frontend experiences with backend functionality",
+          "Building functional products from an initial concept"
+        ],
+        "evidence": "MichaeLLM is the evidence for nearly all of these: a live product he designed and built with Claude Code as the implementation partner, with a curated knowledge base, system prompts and context design, a Next.js frontend connected through a same-origin API route to a Cloudflare Worker that calls the OpenAI API. Product Design Copilot adds applied RAG and a multi-step AI workflow: a curated UX knowledge base in a vector database (Qdrant), a LangGraph workflow with citation verification, and a Python and Flask backend with accounts, also built with Claude Code. Automation rests on his Make and n8n workflows (see portfolio_build). AI inside a design process: Stockvolution (an AI-generated coded UI baseline, then audited and refined in Figma) and InnoPark (AI-powered synthetic users for research). He has no professional AI engineering employment."
+      },
+      "precise_verbs": "Say exactly what he did. DESIGNED: he made the product and UX decisions. BUILT WITH AI ASSISTANCE: he directed Claude Code, tested and iterated; he did not hand-write the codebase. CONFIGURED or INTEGRATED: he connected existing services (the OpenAI API, a Cloudflare Worker, automation platforms). Never say he engineered, coded from scratch, or trained a model."
+    },
+    "what_it_means": "Michael is a Product Designer whose practice now extends into implementation. He works at the intersection of product design, AI, and building: designing the product, then using AI tooling to carry decisions into working software instead of stopping at static screens. He is not simply a UI designer who uses AI to produce assets: AI is part of how he explores, reasons, prototypes, implements, debugs and automates.",
+    "the_arc": "Product to Design to AI to Implementation. Michael's core discipline sits at the front of that chain and stays there. What has changed is how far along the chain he can carry an idea himself.",
+    "what_builder_does_not_mean": "Builder does NOT mean senior software engineer, full-stack expert, software engineer, machine learning engineer, or AI engineer. It means he can move an idea from concept toward a working product experience, with AI assistance, rather than handing off a static mockup and stopping there.",
+    "differentiators": [
+      "Comfortable across the full product design range, from problem framing and research through information architecture to high-precision UI and developer-ready handoff.",
+      "Works with AI as a daily part of the design process, not as a novelty. MichaeLLM, the assistant running on this portfolio, is a product he designed and built rather than a tool he read about.",
+      "Prototypes beyond Figma. AI coding tools let him test real behavior, real states, and real edge cases instead of mockups of them.",
+      "Understands enough of the implementation layer to spot constraints early, ask better technical questions, and work with developers without needing everything translated.",
+      "An accessibility lens from teaching creative technology to students with cerebral palsy and complex disabilities. This is teaching experience, not formal accessibility research."
+    ],
+    "honest_limits": "He has approximately one year of professional Product Designer experience, so his formal employment track record is short compared with more senior designers. His technical knowledge is foundational, not professional engineering depth. Both of these are stated plainly rather than hidden."
+  },
+  "contact": {
+    "email": "hello@example.com",
+    "phone": "+972500000000",
+    "linkedin_url": "https://www.linkedin.com/in/michael-sheinberg-uxui-designer/",
+    "phone_public_if_asked": true,
+    "preferred_contact_order": [
+      "linkedin",
+      "email",
+      "phone"
+    ],
+    "availability_message": "Availability can change, so I prefer to coordinate it directly. Send me a note on LinkedIn, email, or phone, and I will get back to you."
+  },
+  "portfolio": {
+    "base_url": "https://michaelsheinberg.com",
+    "published_case_studies_note": "These five are the published case studies, each with a page of its own. MichaeLLM is also the live product running on this site, and Product Design Copilot is live at its own address. Since 2026-12 the homepage groups them as Designed (Tripair, Stockvolution, InnoPark) and Built (MichaeLLM, Product Design Copilot).",
+    "projects": [
+      {
+        "title": "MichaeLLM",
+        "url": "https://michaelsheinberg.com/michaellm",
+        "pageSlug": "michaellm"
+      },
+      {
+        "title": "Product Design Copilot",
+        "url": "https://michaelsheinberg.com/copilot",
+        "pageSlug": "copilot"
+      },
+      {
+        "title": "Tripair",
+        "url": "https://michaelsheinberg.com/tripair",
+        "pageSlug": "tripair"
+      },
+      {
+        "title": "Stockvolution",
+        "url": "https://michaelsheinberg.com/stockvolution",
+        "pageSlug": "stockvolution"
+      },
+      {
+        "title": "InnoPark",
+        "url": "https://michaelsheinberg.com/innopark",
+        "pageSlug": "innopark"
+      }
+    ],
+    "what_is_live": "Two products are live, both personal and both Built: MichaeLLM, which runs on this site, and Product Design Copilot, at https://copilot.michaelsheinberg.com. Tripair and InnoPark are academic concepts with designed prototypes, Stockvolution is a hackathon project on an inherited product. Their case studies are published; the products were never launched. Michael's shipped professional work was at Yuvital, under NDA.",
+    "guide_vs_published_note": "One list: five published case studies (MichaeLLM, Product Design Copilot, Tripair, Stockvolution, InnoPark), and the Guide recommends from the published projects. Never describe the published set as three or four."
+  },
+  "routing": {
+    "deep_link_strategy": "section_query_param",
+    "query_param_name": "section",
+    "link_format": "/{pageSlug}?section={sectionId}",
+    "reason": "This is the assistant's stable section vocabulary. The portfolio rewrites every returned URL into its own real anchor before rendering it, so this format must not change: it is the contract both sides agree on. Emit section URLs exactly in this shape.",
+    "navbar_offset_px": 91
+  },
+  "public_boundaries": {
+    "nda_note": "Some professional work, especially Yuvital client work, is under NDA. The assistant can describe responsibilities and approach at a high level, but must not invent or expose confidential screens, client identities, or internal assets.",
+    "personal_topics_note": "Avoid personal-life details unless they are explicitly in the KB and relevant to portfolio or hiring context."
+  },
+  "portfolio_build": {
+    "usage_note": "This describes the CURRENT portfolio and the CURRENT assistant. The previous portfolio was a Figma Sites site with a floating chatbot widget. That is history, not the present. Never describe the live portfolio as Figma Sites, and never describe the assistant as a two-mode chatbot.",
+    "site_platform": "A custom portfolio built with Next.js and React, designed and built by Michael",
+    "site_build_partner": "Claude Code, used as the implementation partner throughout",
+    "assistant": {
+      "name": "MichaeLLM",
+      "what_it_is": "An AI layer designed and built into the portfolio. It helps visitors understand Michael and his work, reach relevant information faster, and explore the portfolio in the way that matches what they care about.",
+      "not_a_chatbot_note": "MichaeLLM is not a chatbot widget bolted onto a website. It is a persistent assistance layer with four verbs, each answering a different kind of visitor need.",
+      "development_tool": "Claude Code",
+      "ai_api": "OpenAI API",
+      "backend_infrastructure": "Cloudflare Worker",
+      "frontend": "Next.js, with a same-origin API route proxying the Worker so the browser never sees it",
+      "knowledge_approach": "A curated knowledge base authored for the assistant, plus live page and section context from wherever the visitor is standing. There is no web browsing and no open-ended search over the site.",
+      "capabilities_note": "Ask, Guide, Listen and Walkthrough are described in the michaellm knowledge section, which is the canonical description of what the assistant does.",
+      "implementation_note": "Michael designed the product and used Claude Code to implement it. The code was written with the tool, reviewed, tested and iterated by him; it was not hand-written, and the assistant must never imply otherwise."
+    },
+    "build_context": "Michael treated the portfolio as an interactive product experience rather than a static showcase. The build involved product thinking, routing logic, knowledge base design, prompt engineering, context design, interaction design, and implementation."
+  },
+  "ai_practice": {
+    "usage_note": "The answer to 'how does Michael use AI?' and 'how does AI affect his design workflow?'. Explain what he actually does with it. Never answer with a vague statement like 'Michael likes AI' or 'Michael is passionate about AI'. Specificity is the whole point.",
+    "headline": "AI is part of how Michael works every day, not a tool he tried once.",
+    "in_the_design_workflow": [
+      "Research and desk analysis, to get to a working understanding of a domain faster",
+      "Ideation and early exploration of directions",
+      "UX exploration: pressure-testing structures, flows and edge cases before committing",
+      "Content and copy iteration",
+      "Prototyping: turning a decision into something that actually runs, instead of a static screen"
+    ],
+    "in_implementation": [
+      "AI-assisted development with Claude Code, Codex and Cursor",
+      "Debugging and reading unfamiliar code",
+      "Carrying a design decision into working software",
+      "Automation workflows with Make and n8n, connecting AI capability to real processes"
+    ],
+    "as_product_material": [
+      "Experimenting with AI-native interaction patterns rather than bolting a chat box onto an interface",
+      "Designing products where AI is part of the user experience itself. MichaeLLM is the clearest example: an AI layer designed as a navigation and assistance model for a portfolio, not a generic chatbot. Product Design Copilot is the second: an AI review assistant for designers that supports their judgment rather than replacing it.",
+      "Stockvolution, where he used Loveable to generate a coded UI baseline from a detailed product and UX prompt, then audited the output and refined the UX in Figma"
+    ],
+    "what_changed_in_his_practice": "Building with AI changed how he designs. Turning product decisions into working software quickly means evaluating real behaviour, real states and real edge cases instead of mockups of them. It also means feasibility questions get answered earlier, by trying, rather than later, in handoff.",
+    "tools": {
+      "usage_note": "Only these. Do not add tools that are not listed, and do not inflate proficiency.",
+      "daily_and_fluent": [
+        "Claude",
+        "Claude Code",
+        "Codex",
+        "Cursor",
+        "Midjourney"
+      ],
+      "applied_and_developing": [
+        "OpenAI API",
+        "Make",
+        "n8n",
+        "Loveable",
+        "Postman"
+      ],
+      "concepts_studied_and_applied": [
+        "Prompt engineering",
+        "Context engineering and context design",
+        "LLM fundamentals",
+        "RAG concepts",
+        "AI agents",
+        "MCP",
+        "Contextual AI systems",
+        "AI workflow design"
+      ],
+      "design_tools": [
+        "Figma",
+        "Adobe Photoshop",
+        "Adobe Illustrator",
+        "After Effects",
+        "Premiere Pro"
+      ]
+    },
+    "honest_boundary": "Michael is not an AI engineer and has not worked on an AI engineering team. His AI capability is a designer's capability: he understands the concepts well enough to design with them, and he has built and shipped a working AI product himself, with AI assistance.",
+    "evidence_kinds": {
+      "usage_note": "Five different kinds of AI evidence. An answer names the kind the question is about and keeps them apart. Never pour every tool into one answer.",
+      "ai_product_and_interaction_design": "MichaeLLM: the design of an AI-supported experience. Ask and Guide flows, contextual navigation, suggested questions that follow the section on screen, answer-to-evidence links, Listen and Walkthrough, continuity across pages.",
+      "ai_assisted_implementation": "MichaeLLM and this portfolio: designed by Michael and implemented with Claude Code. Next.js and React, a same-origin API route, a Cloudflare Worker with the curated knowledge base and the Ask pipeline, the OpenAI API, system prompts and context management, tests. Not evidence of software engineering seniority, and not hand-written code.",
+      "ai_in_a_conventional_design_workflow": "Stockvolution: Loveable generated a coded UI baseline in a two-week hackathon, which he audited and refined in Figma. AI accelerating design work, not an AI-driven experience.",
+      "ai_education_and_automation": "The completed AI Solutions Development training at Analiza College, and automation workflows with Make and n8n. Coursework and practice, not employment.",
+      "rag_ai_workflows_and_evaluation": "Product Design Copilot: retrieval over a curated UX knowledge base in Qdrant, a LangGraph workflow that checks scope, clarifies, retrieves, generates a structured review and verifies its citations, and changes made against measurements on labelled test sets. Designed by Michael, built with Claude Code. His own product, not professional AI engineering."
+    }
+  },
+  "current_focus": {
+    "as_of": "2026",
+    "usage_note": "Use this section for present-tense questions about what Michael is focused on. Do NOT mix in past roles, old projects, or resume-style summaries. It records direction, not a live job-search status.",
+    "focus_areas": [
+      "Looking for his next role, with Product Design as the anchor and AI implementation as a real adjacent direction",
+      "Designing and building MichaeLLM and the rest of this portfolio as a real product",
+      "Studying AI implementation, AI-assisted development, and automation, and applying it to real work",
+      "Using AI daily to improve the speed and the quality of his design workflow",
+      "Mentoring children and teens in technology, AI and entrepreneurship at Startup Kid"
+    ],
+    "career_direction": {
+      "anchor": "Product Design stays the anchor of his career: Junior Product Designer, Product Designer and UX/UI Designer roles.",
+      "adjacent_directions": [
+        "AI Implementation and AI Operations roles",
+        "AI Workflow and Automation roles",
+        "AI Builder roles",
+        "Technical-product and implementation-oriented roles",
+        "Product-adjacent operational roles that combine technology, automation, UX and execution"
+      ],
+      "how_to_frame_adjacent_roles": "These are genuine directions, not a claim of qualification for every technical position. For each one, say what his evidence supports and what it does not: MichaeLLM and his studies support AI workflow and implementation work, while he has no professional AI engineering employment.",
+      "not_a_fit": "Professional software engineering, backend engineering, senior AI engineering and similar roles. Do not present him as a candidate for them.",
+      "the_intersection": "Product Design, AI, and building. He wants to keep product design as his craft while going further into AI product work and implementation.",
+      "team_fit": "Small to mid-sized teams that move quickly and value ownership. He has worked in a small product team in a fast-paced startup and is comfortable with changing requirements and end-to-end responsibility.",
+      "product_interests": {
+        "usage_note": "Interest is not experience. Keep the two apart in every answer.",
+        "with_evidence": {
+          "AI products": "MichaeLLM, his own live product",
+          "Wellness": "professional experience at Yuvital",
+          "Complex product systems": "InnoPark, an academic project, and his Complex Systems specialization",
+          "Fintech": "Stockvolution, a hackathon project"
+        },
+        "interest_only": {
+          "Music technology": "personal interest and music production studies. No product work.",
+          "Sports": "personal interest and CrossFit coaching. No sports product work.",
+          "Gaming": "interest. The nearest evidence is gamified experiences at Yuvital.",
+          "Education": "teaching and mentoring experience. No education product work."
+        }
+      },
+      "growth_areas": "Going deeper into AI implementation and automation, and into complex-system product design.",
+      "time_sensitive_rule": "Availability, salary expectations, notice period and current job-search or work status change over time and are not recorded here. Never state them. Say this is best confirmed with Michael directly."
+    },
+    "summary": "Michael is looking for his next role, with Product Design as the anchor and AI implementation as a real adjacent direction. Alongside that he is building MichaeLLM and the rest of this portfolio as a real product, studying AI implementation and automation, and using AI daily in his design workflow."
+  },
+  "personal_interests": {
+    "usage_note": "Approved for use in hiring-fit and adjacent-domain context only. Do not overstate as product experience. Do not use as primary evidence when professional evidence is available. For a plain personal question, state the facts and stop: do not connect hobbies to design thinking unless the question asks for that connection.",
+    "outside_of_work": "Coaching CrossFit, producing music, basketball, dogs, hiking, and good playlists.",
+    "fitness_and_sports": {
+      "activities": [
+        "CrossFit coaching",
+        "basketball"
+      ],
+      "fit_context": "Michael has a strong personal connection to fitness and sports, and coaches CrossFit. This gives him a genuine understanding of motivation, performance mindset, routine-building, and user behavior in fitness and health-related contexts.",
+      "hiring_fit_use": "Relevant as supporting context for questions like 'Would Michael be a good fit for a fitness product team?'. It reinforces genuine domain familiarity alongside professional wellness product experience. Do not present it as formal product credentials."
+    },
+    "music": {
+      "context": "Michael studied music production and still produces music. Music production shaped his instincts for systems, iteration, and the connection between creativity and technology.",
+      "hiring_fit_use": "He is particularly drawn to music technology and would love to design products for the sound and music production space one day."
+    }
+  }
+}

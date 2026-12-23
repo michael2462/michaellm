@@ -1,0 +1,695 @@
+{
+  "kb_version": "1.0.0",
+  "deep_link": {
+    "type": "query_param",
+    "param": "section",
+    "template": "/{pageSlug}?section={sectionId}"
+  },
+  "projects": [
+    {
+      "id": "tripair",
+      "title": "Tripair",
+      "pageSlug": "tripair",
+      "url": "https://michaelsheinberg.com/tripair",
+      "project_type": "Academic project",
+      "team": {
+        "team_size": 3,
+        "michael_role": "UX/UI Designer",
+        "setup_note": "Research and goal-setting were done together, then execution was split by screen ownership with regular sync and feedback sessions."
+      },
+      "one_line_summary": "Tripair is a mobile app concept that helps travelers and locals discover compatible people and social meetups, before a trip or in real time during it.",
+      "public_fact_scope_note": "Research and prototype project. Do not imply a shipped product, real users, or any measured result.",
+      "tags": {
+        "market_context": [
+          "B2C"
+        ],
+        "product_types": [
+          "Mobile app"
+        ],
+        "signals": [
+          "user-facing",
+          "social discovery",
+          "matching",
+          "travel"
+        ]
+      },
+      "routing_signals": {
+        "strong_for": [
+          "B2C",
+          "Mobile app",
+          "UI craft and visual polish",
+          "UX flows and information architecture"
+        ],
+        "secondary_for": [
+          "Problem framing and research"
+        ]
+      },
+      "proof_points": [
+        "Academic context: Tripair is an academic research-to-prototype project, not a shipped product.",
+        "Project scope: The project includes research and a designed prototype, covering key flows and core screens.",
+        "Research inputs: Insights were gathered through informal interviews, survey responses, and firsthand travel stories to understand emotional and practical barriers to connecting while traveling.",
+        "Audience definition: The project defines the target audience as socially curious, mobile-first travelers aged 18-35 and three audience groups: Pre-Trip Travelers, On-the-Road Travelers, and Social Locals (residents, not travelers).",
+        "Market learning: The project includes a scan of direct competitors (GAFFL, Travello, Couchsurfing), Meetup, and indirect alternatives (Bumble, Facebook Groups, TripAdvisor).",
+        "Solution structure: Two adaptive user flows serve the three audience groups, with a feature set that includes onboarding, swipe matching, live map discovery, and profile-based decision-making.",
+        "My ownership: Michael owned the swipe-based matching screen and the live location map screen.",
+        "Team process: The project was completed by a team of three designers with shared research and split execution, supported by frequent critique and feedback sessions to maintain consistency."
+      ],
+      "teamwork_takeaways": [
+        "Ideating early as a group improved alignment on the problem and reduced contradictions later in the process.",
+        "Splitting ownership by screens worked because the team kept frequent critique sessions and protected consistency across the experience.",
+        "Regular feedback loops sharpened decisions by challenging assumptions early.",
+        "The project reinforced that structured collaboration improves both speed and quality."
+      ],
+      "sections": [
+        {
+          "sectionId": "tripair.overview",
+          "section_url": "https://michaelsheinberg.com/tripair?section=tripair.overview",
+          "visible_titles": [
+            "The Spark",
+            "The Gap We Saw"
+          ],
+          "summary": "Introduces the travel-social connection problem and frames the core opportunity Tripair is trying to solve.",
+          "proof_points": [
+            "Positions the problem before the solution.",
+            "Establishes the product motivation and user friction in current alternatives."
+          ]
+        },
+        {
+          "sectionId": "tripair.research",
+          "section_url": "https://michaelsheinberg.com/tripair?section=tripair.research",
+          "visible_titles": [
+            "Research",
+            "What we learned",
+            "Market Landscape"
+          ],
+          "summary": "Covers interviews, survey responses and travel stories, key insights, and the competitor and market scan used to shape the concept.",
+          "proof_points": [
+            "Includes interviews, survey responses, and travel stories.",
+            "Includes direct and indirect competitor review."
+          ]
+        },
+        {
+          "sectionId": "tripair.users",
+          "section_url": "https://michaelsheinberg.com/tripair?section=tripair.users",
+          "visible_titles": [
+            "Audience Overview",
+            "Core Use Cases"
+          ],
+          "summary": "Defines the target audience and usage contexts, including traveler segments and social locals.",
+          "proof_points": [
+            "Audience is mobile-first and socially curious.",
+            "Segments include pre-trip, on-the-road, and local users."
+          ]
+        },
+        {
+          "sectionId": "tripair.flows",
+          "section_url": "https://michaelsheinberg.com/tripair?section=tripair.flows",
+          "visible_titles": [
+            "Adaptive User Flows"
+          ],
+          "summary": "Shows the adaptive flow logic that changes based on user context and timing.",
+          "proof_points": [
+            "Focuses on behavioral routing and flow clarity.",
+            "Bridges user intent into the main product paths."
+          ]
+        },
+        {
+          "sectionId": "tripair.solution",
+          "section_url": "https://michaelsheinberg.com/tripair?section=tripair.solution",
+          "visible_titles": [
+            "From Needs to Solutions",
+            "Visual Language"
+          ],
+          "summary": "Presents the feature and UI solution layer, including onboarding, matching, and map-based discovery.",
+          "proof_points": [
+            "Includes swipe-based matching and live map discovery.",
+            "Translates research into product features and UI decisions."
+          ]
+        },
+        {
+          "sectionId": "tripair.takeaways",
+          "section_url": "https://michaelsheinberg.com/tripair?section=tripair.takeaways",
+          "visible_titles": [
+            "Conclusion"
+          ],
+          "summary": "Closes the case study with what Michael learned from the project and its decisions.",
+          "proof_points": [
+            "Captures what changed through research and iteration.",
+            "Acts as a closing reflection for the case study."
+          ]
+        }
+      ],
+      "status": "Academic concept with a designed prototype. Never shipped, no users, no outcomes or metrics.",
+      "design_decisions": [
+        {
+          "decision": "Focus on social compatibility, not romance or hosting.",
+          "why": "Dating apps cause intent confusion, and Couchsurfing is high-commitment and trust-heavy."
+        },
+        {
+          "decision": "Two adaptive flows for three audience groups.",
+          "why": "Pre-Trip Travelers prioritize compatibility and planning, while On-the-Road Travelers and Social Locals share similar motivations."
+        },
+        {
+          "decision": "Combine pre-trip planning and real-time discovery.",
+          "why": "GAFFL is mainly built for planning ahead rather than real-time nearby connection, and Meetup lacks real-time spontaneity."
+        },
+        {
+          "decision": "A familiar swipe interaction for matching.",
+          "why": "It makes finding travel partners simple and fun, not stressful, and supports playful, intuitive exploration."
+        },
+        {
+          "decision": "Show verified info, vibe indicators, trip context and shared interests on profiles.",
+          "why": "People want to meet others, but only if it feels clear and secure, so these build trust and encourage authentic connections."
+        },
+        {
+          "decision": "An orange visual language.",
+          "why": "It conveys energy, curiosity and openness, and stands out in a category where many competitors lean toward corporate blues and dark palettes."
+        }
+      ],
+      "lessons": [
+        "Many early assumptions evolved through user research and iteration.",
+        "Great design means designing for feeling, not just for usability."
+      ]
+    },
+    {
+      "id": "stockvolution",
+      "title": "Stockvolution",
+      "pageSlug": "stockvolution",
+      "url": "https://michaelsheinberg.com/stockvolution",
+      "project_type": "Hackathon UX/UI project",
+      "team": {
+        "team_size": 4,
+        "michael_role": "Sole Product Designer",
+        "team_composition": [
+          "1 product designer (Michael)",
+          "2 backend developers",
+          "1 frontend developer"
+        ],
+        "pm_present": false,
+        "note": "Michael worked with the developers throughout: he flagged issues, they discussed them, he provided exact designs, and the developers implemented them. It was a team effort, not a solo build."
+      },
+      "one_line_summary": "A hackathon UX/UI project that reshaped a partially built no-code algorithmic trading platform into a clearer, more complete strategy-building experience for beginner and intermediate users.",
+      "public_fact_scope_note": "Hackathon project with existing backend logic inherited by the team. Do not imply production launch.",
+      "tags": {
+        "market_context": [
+          "B2C"
+        ],
+        "product_types": [
+          "SaaS"
+        ],
+        "signals": [
+          "complex workflow",
+          "technical product",
+          "strategy generation",
+          "no-code"
+        ]
+      },
+      "routing_signals": {
+        "strong_for": [
+          "SaaS",
+          "AI-assisted workflow",
+          "Execution speed and iteration",
+          "Collaboration and handoff"
+        ],
+        "secondary_for": [
+          "UI craft and visual polish",
+          "Complex systems and constraints"
+        ]
+      },
+      "proof_points": [
+        "Built during a two-week hackathon after the team joined late and inherited a partially built product with rough UI, existing backend logic, and no documentation, no clear purpose, and no product direction. It was originally created by one of the mentors' students.",
+        "Defined two primary user types, Beginners and Intermediates, and used their different needs to guide UX decisions around guidance, clarity, and optional depth.",
+        "Reworked the core journey into a clearer end-to-end flow covering entry, step-by-step strategy creation, strategy generation, results review, and next actions such as simulation or going live.",
+        "My ownership: As the product designer on a hackathon team without a dedicated product manager, Michael carried product thinking alongside design. With the team he redesigned the main experience around a stepper-based creation flow, beginner-friendly preference presets, a transparent loading state during strategy generation, and clearer results explanations. He personally ran the UX audit of the AI-generated design and reviewed the implementation with the developers.",
+        "To move fast within a two-week timeline, Michael used Loveable to generate an initial coded UI foundation from a detailed product and UX prompt, then audited the output, refined the UX in Figma, and delivered developer-ready screens and interaction guidance."
+      ],
+      "sections": [
+        {
+          "sectionId": "stockvolution.overview",
+          "section_url": "https://michaelsheinberg.com/stockvolution?section=stockvolution.overview",
+          "visible_titles": [
+            "The Starting Point",
+            "Defining the Product"
+          ],
+          "summary": "Introduces the hackathon starting conditions and clarifies the product direction and challenge framing.",
+          "proof_points": [
+            "The team inherited an incomplete product state.",
+            "The team reframed the experience around a clearer product definition."
+          ]
+        },
+        {
+          "sectionId": "stockvolution.users",
+          "section_url": "https://michaelsheinberg.com/stockvolution?section=stockvolution.users",
+          "visible_titles": [
+            "Understanding the users"
+          ],
+          "summary": "Defines beginner and intermediate user types and the UX implications of each level.",
+          "proof_points": [
+            "User differences shaped onboarding depth and clarity.",
+            "Supports product decisions with audience framing."
+          ]
+        },
+        {
+          "sectionId": "stockvolution.flows",
+          "section_url": "https://michaelsheinberg.com/stockvolution?section=stockvolution.flows",
+          "visible_titles": [
+            "Mapping the Flow",
+            "A Clearer Path Forward"
+          ],
+          "summary": "Presents the revised end-to-end journey and key structural UX improvements.",
+          "proof_points": [
+            "Covers the strategy creation journey step by step.",
+            "Focuses on trust, clarity, and next actions."
+          ]
+        },
+        {
+          "sectionId": "stockvolution.process",
+          "section_url": "https://michaelsheinberg.com/stockvolution?section=stockvolution.process",
+          "visible_titles": [
+            "Interface Audit",
+            "Tightening the Experience"
+          ],
+          "summary": "Documents UI and UX issues in the inherited version and how they were prioritized for improvement.",
+          "proof_points": [
+            "Highlights gaps in completeness and usability.",
+            "Shows the team's interface audit, and Michael's own audit of the AI-generated design with the developers."
+          ]
+        },
+        {
+          "sectionId": "stockvolution.aiworkflow",
+          "section_url": "https://michaelsheinberg.com/stockvolution?section=stockvolution.aiworkflow",
+          "visible_titles": [
+            "AI-Driven Kickstart"
+          ],
+          "summary": "Explains the AI-assisted workflow used to move fast, including Loveable and Figma refinement.",
+          "proof_points": [
+            "Loveable was used to generate a coded starting point.",
+            "AI output was audited and refined, not used blindly."
+          ]
+        },
+        {
+          "sectionId": "stockvolution.solution",
+          "section_url": "https://michaelsheinberg.com/stockvolution?section=stockvolution.solution",
+          "visible_titles": [
+            "The Final Product"
+          ],
+          "summary": "Shows the final designed experience, key screens, and the improved strategy-building interface.",
+          "proof_points": [
+            "Includes the polished UX/UI solution layer.",
+            "Connects concept, flow, and final interface decisions."
+          ]
+        },
+        {
+          "sectionId": "stockvolution.takeaways",
+          "section_url": "https://michaelsheinberg.com/stockvolution?section=stockvolution.takeaways",
+          "visible_titles": [
+            "Takeaways"
+          ],
+          "summary": "Wraps up lessons learned around ownership, speed, product framing, and AI-assisted execution.",
+          "proof_points": [
+            "Reflects on hackathon constraints and tradeoffs.",
+            "Highlights practical workflow learnings."
+          ]
+        }
+      ],
+      "status": "Hackathon project built on an inherited product. Not a production trading platform and not launched commercially by Michael. No outcomes or metrics.",
+      "design_decisions": [
+        {
+          "decision": "Turn the slow algorithm into a transparent loading moment.",
+          "why": "Processing time was a UX challenge. Instead of hiding it, the delay became a transparent, engaging moment, with backend stages surfaced to build clarity and trust."
+        },
+        {
+          "decision": "Presets for beginners, Customized for more control.",
+          "why": "The product needed a balance between simplicity and depth. Presets give beginners a quick, simple way to choose a strategy style."
+        },
+        {
+          "decision": "Require sign-in later.",
+          "why": "Sign-in at the right moment avoids unnecessary barriers upfront."
+        },
+        {
+          "decision": "Start from an AI-generated baseline.",
+          "why": "With a two-week timeline the team needed to move fast without sacrificing structure, which saved days of front-end work. The limit: AI can accelerate, not replace."
+        },
+        {
+          "decision": "Layer the results.",
+          "why": "Hoverable info buttons explain key metrics without cluttering the interface, and Advanced Metrics serve more experienced users."
+        },
+        {
+          "decision": "Simulation before going live.",
+          "why": "It reinforces a test-before-you-trade mindset: safely test with a virtual wallet, or connect a broker account when ready."
+        }
+      ],
+      "lessons": [
+        "Good UX is translation.",
+        "Tight designer-developer loops are invaluable.",
+        "AI can accelerate, not replace."
+      ]
+    },
+    {
+      "id": "innopark",
+      "title": "InnoPark",
+      "pageSlug": "innopark",
+      "url": "https://michaelsheinberg.com/innopark",
+      "project_type": "Academic UX/UI project",
+      "team": {
+        "team_size": 2,
+        "michael_role": "UX/UI Designer",
+        "setup_note": "Team project completed by Michael and one additional designer."
+      },
+      "one_line_summary": "A UX/UI project that designed a role-based solution to fix coordination breakdowns in amusement park operations caused by disconnected tools and missing real-time visibility.",
+      "public_fact_scope_note": "Academic project covering UX/UI research and product prototyping for a unified amusement park operating system. Do not imply deployment, a real client, real park staff as research participants, or any measured result.",
+      "tags": {
+        "market_context": [
+          "B2B"
+        ],
+        "product_types": [
+          "SaaS"
+        ],
+        "signals": [
+          "complex system",
+          "multi-role operations",
+          "real-time coordination",
+          "operations dashboard"
+        ]
+      },
+      "routing_signals": {
+        "strong_for": [
+          "B2B",
+          "SaaS",
+          "Complex systems and constraints",
+          "UX flows and information architecture"
+        ],
+        "secondary_for": [
+          "Problem framing and research",
+          "UI craft and visual polish"
+        ]
+      },
+      "proof_points": [
+        "Framed and presented as an academic project covering UX/UI research and product prototyping for a unified amusement park operating system.",
+        "Team setup: The project was completed by two designers.",
+        "Defined three core user roles and designed around their different needs and urgency levels: Park Managers, Shift Managers, and Ride Operators.",
+        "Positioned the problem around parks relying on disconnected tools like WhatsApp, Excel, and phone calls, which are not built for real-time operations and create coordination gaps.",
+        "Used AI-powered synthetic users because the team could not access enough real users for a full-scale study: quantitative cross-role questionnaires and qualitative role-specific interviews, both with synthetic users, to identify shared frustrations and role-specific workflows.",
+        "Translated insights into a role-based system concept with early information architecture work and core operational tools including an Issues Screen, Event Scheduler, and Shift Management."
+      ],
+      "sections": [
+        {
+          "sectionId": "innopark.overview",
+          "section_url": "https://michaelsheinberg.com/innopark?section=innopark.overview",
+          "visible_titles": [
+            "Behind the Fun: Chaos",
+            "The Operational Gaps"
+          ],
+          "summary": "Frames the operational problem behind the scenes in amusement parks and the cost of disconnected tools.",
+          "proof_points": [
+            "Shows the gap between visible customer experience and internal operations.",
+            "Establishes the coordination breakdown problem."
+          ]
+        },
+        {
+          "sectionId": "innopark.research",
+          "section_url": "https://michaelsheinberg.com/innopark?section=innopark.research",
+          "visible_titles": [
+            "Understanding the People Behind",
+            "Patterns That Emerged"
+          ],
+          "summary": "Covers role-based research inputs, synthetic-user approach, and cross-role patterns that shaped the product direction.",
+          "proof_points": [
+            "Combines cross-role questionnaires with role-specific interviews, both run with AI-powered synthetic users.",
+            "Captures shared pain points and role-specific needs."
+          ]
+        },
+        {
+          "sectionId": "innopark.flows",
+          "section_url": "https://michaelsheinberg.com/innopark?section=innopark.flows",
+          "visible_titles": [
+            "Mapping the System's Spine"
+          ],
+          "summary": "Presents the information architecture and system flow backbone used to align multiple roles in one product.",
+          "proof_points": [
+            "Focuses on system structure and role logic.",
+            "Supports complex operations and real-time decision-making."
+          ]
+        },
+        {
+          "sectionId": "innopark.solution",
+          "section_url": "https://michaelsheinberg.com/innopark?section=innopark.solution",
+          "visible_titles": [
+            "One System, Three Realities",
+            "The Tools That Matter"
+          ],
+          "summary": "Shows the role-based UX/UI solution and the main operational tools designed for each role.",
+          "proof_points": [
+            "Includes Issues Screen, Event Scheduler, and Shift Management.",
+            "Demonstrates role-based interfaces within one shared system."
+          ]
+        },
+        {
+          "sectionId": "innopark.takeaways",
+          "section_url": "https://michaelsheinberg.com/innopark?section=innopark.takeaways",
+          "visible_titles": [
+            "What This Project Taught Me"
+          ],
+          "summary": "Summarizes product and UX lessons from designing a multi-role operational system.",
+          "proof_points": [
+            "Reflects on complexity, role-based design, and system thinking.",
+            "Closes the case study with practical design takeaways."
+          ]
+        }
+      ],
+      "status": "Academic project. Never deployed at a real park, no real users, no outcomes or metrics. Research used AI-powered synthetic users.",
+      "design_decisions": [
+        {
+          "decision": "Role-specific dashboards in one shared system.",
+          "why": "One size fits all would not work: each role differs in what they care about, how fast they need it, and how they think."
+        },
+        {
+          "decision": "AI-powered synthetic users for research.",
+          "why": "The team could not access enough real users for a full-scale study. The stated cost: this is not a full-scale study with real users."
+        },
+        {
+          "decision": "Map the information architecture before any UI.",
+          "why": "So everything would feel intuitive, not overwhelming."
+        },
+        {
+          "decision": "One-tap issue reporting for operators.",
+          "why": "Operators need fast ways to report issues without leaving their post."
+        },
+        {
+          "decision": "Restraint in showing data.",
+          "why": "It is not about showing everything. It is about showing the right things, in the right way."
+        }
+      ],
+      "lessons": [
+        "Simplify without oversimplifying.",
+        "Own the product, not just the pixels: think like a product owner.",
+        "Data should speak, not shout."
+      ]
+    },
+    {
+      "id": "copilot",
+      "title": "Product Design Copilot",
+      "pageSlug": "copilot",
+      "url": "https://michaelsheinberg.com/copilot",
+      "live_url": "https://copilot.michaelsheinberg.com",
+      "aliases": [
+        "Design Copilot",
+        "Product Copilot",
+        "UX Copilot",
+        "the design review tool",
+        "Michael's AI design assistant",
+        "the UX feedback project"
+      ],
+      "name_note": "Michael's own product. NOT GitHub Copilot, Microsoft Copilot or any other company's Copilot, and not affiliated with them. Inside this portfolio 'Copilot' means this project. A question about GitHub or Microsoft Copilot as such is not about Michael's work. Whether Michael has used GitHub Copilot as a tool is not recorded: never say he does or does not. His recorded AI development tools are Claude Code, Codex and Cursor.",
+      "project_type": "Personal AI product. It began as his project in the Analiza AI studies and he later turned it into a public product.",
+      "team": {
+        "team_size": 1,
+        "michael_role": "Product Designer and AI Builder, solo",
+        "team_composition": [
+          "Michael",
+          "Claude Code, brought in later for the implementation"
+        ],
+        "pm_present": false,
+        "note": "No other person worked on it. A genuine AI-assisted process with a clear division of work (division_of_work): Michael made the high-level decisions and developed it himself through its initial stages; Claude Code, brought in later, continued the implementation and made many lower-level implementation decisions. Never say he wrote every line of code, and never reduce his part to prompting an AI: the architecture, product logic and technical direction are his. NOT professional software engineering experience.",
+        "division_of_work": {
+          "michael": [
+            "Which tools and technologies to use",
+            "The overall system architecture and how the components work together",
+            "The technical logic and the end-to-end technical workflow",
+            "The product requirements and how the product should behave",
+            "Developing the project himself through its initial stages"
+          ],
+          "claude_code": [
+            "Brought in at a later stage to continue the implementation",
+            "The detailed technical work, including many of the lower-level implementation decisions"
+          ]
+        }
+      },
+      "one_line_summary": "An AI assistant that brings professional UX knowledge into everyday design decisions. A designer uploads a screenshot or asks a question and gets a structured UX review grounded in a curated knowledge base, with cited sources and real product examples.",
+      "public_fact_scope_note": "Live and free to try, with a small daily allowance per visitor. No usage, user or adoption figures exist, and no external usability testing or structured feedback from designers has been done yet (validation_status). Every number below is an internal benchmark on small labelled sets, run by Michael during development: never present one as a real-world user outcome. The source repository is private: never state credentials, keys, quota values, spend caps, hosting regions, admin features or security internals.",
+      "validation_status": "No external usability testing and no structured feedback from other designers yet. The evaluation numbers are internal technical evaluations he ran during development. Never claim product-market fit, adoption, user satisfaction or usability validated with real users. Say so plainly, then what IS measured, and that it is live to try.",
+      "status": "Live product at copilot.michaelsheinberg.com. First version submitted for the course on 2026-09-16; the public product version (screenshot reviews, accounts, UX Score) went live on 2026-12-19. Personal project, not a client or commercial product.",
+      "sections": [
+        {
+          "sectionId": "copilot.problem",
+          "section_url": "https://michaelsheinberg.com/copilot?section=copilot.problem",
+          "visible_titles": [
+            "Understanding the Problem",
+            "The context",
+            "The challenge"
+          ],
+          "summary": "Why he built it, and the problem: the right UX guidance for a specific screen, when general-purpose answers are generic or hard to verify."
+        },
+        {
+          "sectionId": "copilot.solution",
+          "section_url": "https://michaelsheinberg.com/copilot?section=copilot.solution",
+          "visible_titles": [
+            "The solution"
+          ],
+          "summary": "A second perspective: the issue, why it matters and what to change, with citations, supporting the designer's judgment."
+        },
+        {
+          "sectionId": "copilot.system",
+          "section_url": "https://michaelsheinberg.com/copilot?section=copilot.system",
+          "visible_titles": [
+            "Designing and Building the System"
+          ],
+          "summary": "The architecture as a whole, Michael's: a RAG design where a curated knowledge base and a verified workflow produce the review."
+        },
+        {
+          "sectionId": "copilot.knowledge",
+          "section_url": "https://michaelsheinberg.com/copilot?section=copilot.knowledge",
+          "visible_titles": [
+            "Creating the knowledge base"
+          ],
+          "summary": "82 UX documents across 11 domains, embedded with OpenAI and indexed in Qdrant."
+        },
+        {
+          "sectionId": "copilot.workflow",
+          "section_url": "https://michaelsheinberg.com/copilot?section=copilot.workflow",
+          "visible_titles": [
+            "Designing the AI workflow"
+          ],
+          "summary": "Python, Flask and LangGraph: scope check, clarification, retrieval, structured review, citation verification."
+        },
+        {
+          "sectionId": "copilot.development",
+          "section_url": "https://michaelsheinberg.com/copilot?section=copilot.development",
+          "visible_titles": [
+            "Designing the AI workflow"
+          ],
+          "summary": "How it was built: Flask, visual research moved from n8n into Python, and Claude Code joined to continue the implementation."
+        },
+        {
+          "sectionId": "copilot.product",
+          "section_url": "https://michaelsheinberg.com/copilot?section=copilot.product",
+          "visible_titles": [
+            "The final product",
+            "Try the live product"
+          ],
+          "summary": "The live app: screenshot and text reviews, cited recommendations, visual research, the UX Score, saved conversations, deployment."
+        }
+      ],
+      "product_story": {
+        "problem": "Evaluating an interface means moving between UX research, design guidelines and examples from other products. Finding information is easy; finding the right information for a specific design problem and turning it into a practical recommendation takes time. General-purpose AI assistants are faster, but their answers can be generic or hard to verify.",
+        "audience": "Designers who want a second perspective on their work.",
+        "why_he_built_it": "Starting his AI Engineering studies, he wanted a project that connected his new technical skills with his product design background. Rather than another general-purpose chatbot, he chose a problem he could relate to as a designer.",
+        "stance": "It supports the designer's judgment rather than claiming to know how real users behave.",
+        "what_happens": [
+          "Screenshot first: the first screen is one drop zone for a screenshot (drag, paste or choose a file) with an optional note on what to improve. A text question is the secondary path.",
+          "A screenshot is downsized and re-encoded in the browser, which also strips location metadata, sent to the model for that one review, and never stored or logged. A short neutral description of the screen is kept instead, so follow-ups can continue; to ask about visual details later, the user attaches it again.",
+          "The review: a two to three sentence summary, what it is based on, then up to five topics of prioritized points (high, medium, low). Each point says its basis, observed in the screenshot, reported in the question, or assumed (a cause to check), and cites numbered knowledge-base sources. Each recommendation is said once.",
+          "Visual research then runs: it fetches the cited source pages, extracts image candidates and ranks real product examples, each with why it is relevant and what to take away.",
+          "A question outside UX gets a scope message; one too vague to review gets one clarifying question. Neither invents an answer.",
+          "Guests can try it without an account. Signing in with Google saves conversations, so a review can be reopened, renamed and continued with follow-up questions."
+        ],
+        "ux_score": "An AI heuristic estimate from one screenshot, not a validated usability metric: it estimates, it does not measure usability. Shown with the first review of a screenshot: five stars across five dimensions (clarity and content, visual hierarchy and layout, accessibility as far as it is visible, navigation and wayfinding, interaction design), labelled 'AI heuristic estimate, not a validated usability metric'. The model lists visible evidence, strengths and problems with a severity (blocking, errors, friction, minor); code turns each dimension's worst problem into its score (1 to 5) and the overall score is the mean of the assessed dimensions in half stars. A dimension the screenshot cannot show is 'not assessed' rather than guessed, keyboard and screen-reader support are never scored, hedged wording counts as minor at most, and with fewer than three assessed dimensions there is no overall score. If the review cannot be verified, no score is shown. Why: when the model picked the numbers directly, scores were lenient and unstable (a weak sign-up form got 3.5, 'Good'; one dialog's accessibility came back 5, 3 and 4 on three runs).",
+        "design_iterations": [
+          "Version 1 (September 2026, the course version): a text chat whose answers were raw markdown with [K3]-style source tags, plus a visual research flow in n8n.",
+          "Version 2: structured output instead of prose: a summary, prioritized points and separate key recommendations.",
+          "Version 3: an editorial layout that reads like an article rather than a dashboard: numbered citations, research cards redesigned, and the key-recommendations list removed because the findings repeated it.",
+          "December 2026 product version: screenshot-first entry, Google accounts with saved conversations and follow-ups, and the UX Score."
+        ],
+        "design_iterations_note": "Only version 3 has a recorded reason: the key-recommendations list repeated the findings, so it was removed. For the other steps no reason is recorded: describe what changed, not why. No user feedback, user testing or usage data is behind any of them: never write 'feedback showed', 'feedback indicated' or 'users said'."
+      },
+      "architecture": {
+        "stack": "Python and Flask (REST API, gunicorn in Docker), LangGraph, OpenAI gpt-4.1-mini (text and image input) and text-embedding-3-small, Qdrant (Qdrant Cloud in production), Neon Postgres for accounts and conversations, Google OAuth through Authlib, a plain HTML, CSS and JavaScript interface, deployed as a Docker container on Vercel. n8n only for emailing research, which is off in the public product.",
+        "knowledge_base": "82 Markdown units of professional UX knowledge in 11 domains, one vector per unit (units are short and self-contained, so splitting would fragment principles and citations), embedded with OpenAI embeddings and indexed in Qdrant. It is the product’s own knowledge, separate from MichaeLLM’s.",
+        "workflow": "A LangGraph state machine of 7 nodes and 2 routers, 3 model calls per completed review: (1) triage reads the question (and screenshot) once for scope, prompt-injection attempts and vagueness, and also writes a search query in UX vocabulary; (2) retrieval runs two queries, the question and that UX query, and fuses them with reciprocal rank fusion, keeping the top 5 units; (3) generation writes the review as strict JSON, and can only cite labels that were actually retrieved; (4) verification: citations are checked in code first, then one model call checks grounding, relevance, scope and calibration, and observed points against the screenshot; a failed review gets one bounded retry with feedback, and the system fails closed with a warning rather than showing an unverified answer as verified.",
+        "why_this_approach": [
+          "RAG over a curated base rather than model memory: answers come from specific UX sources it can cite and a user can check, which is the gap general-purpose assistants leave.",
+          "A defined workflow rather than an autonomous agent: the flow has branches and a bounded loop, and an agent would make cost and behaviour unpredictable. LangGraph makes the branches explicit and drawable; plain Python would also work.",
+          "Two-query retrieval with rank fusion: measured as the only option that removed every retrieval miss. BM25, dense-plus-BM25 hybrid and metadata-enriched embeddings did not help on 82 short documents; a reranker or HyDE would add a model and latency to fix a problem the second query already fixed.",
+          "Qdrant: already in place, runs in Docker, clear API. With 82 vectors any vector store would do (pgvector, FAISS and Chroma were the alternatives considered), so changing it would solve nothing. The documented reason is pragmatic, not a comparison of vector databases.",
+          "Clarification derived from the triage output (no concrete problem named) instead of asking the model directly: the direct question was unreliable, flagging 9 to 54 of 66 test questions, the derived signal 0.",
+          "Strict JSON schema outputs instead of parsing prose: guaranteed shape, with refusals and truncation detected explicitly.",
+          "Neon Postgres with Authlib for accounts, over Supabase and storing users in Qdrant: fewest moving parts, plain Postgres, and Qdrant is not a database for users.",
+          "The upgrade’s documented rule: a change had to fix a measured problem."
+        ],
+        "privacy_and_safety": "Screenshots are never stored, cached or logged. Text inside a screenshot is treated as content to review, never as instructions. The research fetcher checks every URL is public before fetching. Follow-up context is rebuilt on the server, never trusted from the browser."
+      },
+      "evaluation": {
+        "rule": "Internal benchmarks on small labelled sets built during development, scored by code and by a model judge. They show the system improved against its own earlier version. They are not user outcomes.",
+        "original_vs_upgrade": "The September version had 9 nodes and 4 routers, two input checks and two output judges. Its audit found the weaknesses the December upgrade fixed, among them 58% of reviews regenerated on the 12 internal test questions because one judge’s feedback was not actionable.",
+        "review_flow_12_questions": "On 12 internal test questions, the September version against the December upgrade: average latency 13.0 s to 7.3 s; model calls per review 6.2 to 3; cost per review $0.0042 to $0.0025 (about 40% lower); regenerated reviews 58% to 0%; quality held (a blind gpt-4.1 judge scored faithfulness, citations and actionability 5 of 5 before and after); 0 fabricated sources and 0 unsupported claims.",
+        "retrieval_66_questions": "On 66 labelled retrieval questions: right source first: 77% to 88%; within the top 5: 94% to 100%, with 4 misses to 0. BM25 and dense-plus-BM25 hybrid search did not beat it.",
+        "routing": "Triage on a held-out set of 16 questions it was never tuned on: 87.5% to 100%.",
+        "visual_research_12_requests": "On 12 visual-research requests: the original n8n path returned examples for 0 of 12 in the live test (an expired credential broke ranking). The Python rewrite completed all 12, 8 with examples, in about 4 s, at about a third of the n8n design’s ranking cost, with similar precision.",
+        "ux_score_consistency": "4 synthetic screens, 4 runs each: 15 of 16 runs validated and shown, all within half a star of the median, and the ordering of good and weak screens held. Not validated against expert ratings or real users.",
+        "cost_to_run": "Measured model cost per request: about $0.003 for a text review, $0.006 for a screenshot review, $0.003 for visual research. A screenshot review takes 12 to 20 s end to end. Visitors pay nothing.",
+        "tests": "90 offline tests with fake model and database clients, live checks, and an end-to-end browser test of the deployed product."
+      },
+      "hardest_part": "His biggest personal challenge was learning how to architect a product of this kind: which technologies to use, how the components communicate, how information flows, and how to turn a product idea into an architecture that works. It mattered because he came to it from Product Design while expanding his technical skills. This is his own challenge, separate from the engineering problems in hard_problems_documented, which may follow as examples, never replace it.",
+      "hard_problems_documented": [
+        "Reviews that pass verification without endless regeneration: on the 12 internal test questions, the first version regenerated 58% of reviews because a judge’s feedback was not actionable. Merging two judges into one verification step with code checks first took it to 0% on the same set.",
+        "A UX Score worth trusting: model-picked numbers were lenient and unstable, which led to scoring from classified evidence in code.",
+        "Visual research: the n8n path broke on an expired credential and returned no examples in the live test, so the research moved into Python, with n8n kept only for email.",
+        "Retrieval misses on short documents, removed by the second, UX-vocabulary query."
+      ],
+      "limitations": [
+        "It knows only its 82 curated units; outside them it declines or says less rather than improvising.",
+        "A screenshot shows one static state: no flows, behaviour, keyboard or screen-reader use.",
+        "The UX Score is a heuristic estimate from one screenshot, not a validated usability metric.",
+        "It cannot replace research with real users, and does not claim to.",
+        "Evaluation sets are small and partly judged by a model.",
+        "Documented next steps: a pairwise evaluation set, streaming answers, and evaluating the UX Score against expert-rated real screenshots."
+      ],
+      "comparisons": {
+        "vs_chatgpt": "A general assistant answers from model memory and does not show where a claim comes from. Copilot answers only from its curated UX knowledge, cites every claim to a retrieved source, checks those citations before showing the review, refuses what is out of scope, asks when the problem is unclear, and says whether each point is observed, reported or assumed.",
+        "vs_michaellm": "Both are AI products Michael designed and built with Claude Code, in the Built category. MichaeLLM is the assistant inside this portfolio: it explains Michael’s work from a curated knowledge base about him, with no RAG and no vector database, on Next.js, a Cloudflare Worker and the OpenAI API. Copilot is a separate product for designers: a RAG system with a vector database, a multi-step LangGraph workflow with verification, screenshot input, accounts and its own UX knowledge base, built in Python and Flask."
+      },
+      "design_decisions": [
+        {
+          "decision": "Ground every answer in a curated knowledge base and verify citations.",
+          "why": "General-purpose answers can be generic or hard to verify. A designer should be able to check where a recommendation comes from."
+        },
+        {
+          "decision": "Say the basis of every point.",
+          "why": "Observed, reported and assumed are different kinds of evidence; an assumption is presented as a cause to check, not a finding."
+        },
+        {
+          "decision": "Screenshot first, text second.",
+          "why": "The screen is what a designer brings; the review can then point at what is actually visible."
+        },
+        {
+          "decision": "Each recommendation once, in an editorial layout.",
+          "why": "A separate key-recommendations list repeated the findings, so it was removed."
+        },
+        {
+          "decision": "The UX Score is computed by code from classified evidence, never picked by the model.",
+          "why": "Model-picked scores were lenient and unstable; classification made them traceable and consistent."
+        },
+        {
+          "decision": "Never store screenshots.",
+          "why": "Privacy. Follow-ups use the written review and a neutral screen description instead."
+        }
+      ],
+      "lessons": [
+        "One of Michael's biggest takeaways was that building a reliable AI product requires designing the entire system around the model. How information is retrieved, how decisions are made, how answers are verified and how uncertainty is communicated are all product design decisions.",
+        "The project expanded his understanding of Product Design into system architecture, AI behavior, information flow and trustworthy product experiences."
+      ],
+      "lessons_note": "An approved editorial summary, not a quote: never in quotation marks, never 'he said' or 'in his words'. Say 'one of his biggest takeaways was that...'.",
+      "knowledge_gaps": "Not recorded: real users, usage or adoption; any usability testing or designer feedback (none yet: validation_status); the course outcome; when Claude Code joined and which individual lower-level choices it made. Say so, and offer what IS recorded."
+    }
+  ]
+}

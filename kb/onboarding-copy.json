@@ -1,0 +1,78 @@
+{
+  "_comment": "Onboarding presentation copy. Edit here. Do not hardcode in onboarding.ts.",
+
+  "one_liners": {
+    "Recruiter": {
+      "innopark":      "Best entry point to evaluate structured delivery, systems thinking, and multi-role product design in an academic B2B project.",
+      "tripair":       "Best place to review mobile UX thinking, research decisions, and visual polish across a full end-to-end project.",
+      "stockvolution": "Strongest signal for execution speed and AI-assisted workflow. A hackathon product's main experience redesigned in two weeks."
+    },
+    "Design Manager": {
+      "innopark":      "Best case for evaluating IA decisions and role-based UI differentiation.",
+      "tripair":       "Strongest case for reviewing UX process depth. Structured research, adaptive flows, and high-fidelity mobile execution.",
+      "stockvolution": "Best place to evaluate craft and decision-making under constraint. From inherited broken state to final UI in two weeks."
+    },
+    "Product Manager": {
+      "innopark":      "Best match for reviewing product thinking in design. Role-based flows and decisions shaped by each role's needs.",
+      "tripair":       "Best case for evaluating research-to-decision clarity, documented flows, and research-backed product rationale.",
+      "stockvolution": "Strongest signal for product ownership. Michael carried product thinking alongside design on a hackathon team with no PM, in two weeks."
+    },
+    "Founder": {
+      "innopark":      "Best case to evaluate product thinking in a complex B2B concept. Research through role-based interfaces, two-person academic team.",
+      "tripair":       "Best place to see a consumer concept taken from zero to prototype, shaped by user research.",
+      "stockvolution": "Strongest signal for speed and judgment under pressure. Inherited product, main experience redesigned in a two-week hackathon."
+    },
+    "Other": {
+      "innopark":      "Best entry for systems thinking and structure. Academic multi-role B2B design with clear IA and role-specific UI.",
+      "tripair":       "Best entry for mobile design process. User research, adaptive flows, and polished high-fidelity screens end to end.",
+      "stockvolution": "Best entry for AI-assisted design and fast execution. A hackathon SaaS product's main experience redesigned in two weeks."
+    }
+  },
+
+  "why_by_focus": {
+    "innopark": {
+      "Research and problem solving":    "Research-led approach: questionnaires and interviews with AI-powered synthetic users, to surface shared pain points.",
+      "Product thinking and user flows": "Deep IA work: designed the system backbone for three distinct operational roles in one product.",
+      "UI quality and visual craft":     "Clean, role-appropriate interfaces, each shaped by what that role needs and how fast it needs it.",
+      "Complex systems":                 "Designed for real-time multi-role coordination. The core challenge is system complexity, not just UI.",
+      "Speed and execution":             "Academic project taken from research through to designed interfaces by a two-person team.",
+      "Teamwork and delivery":           "Two-designer academic collaboration across research, architecture and role-specific interfaces.",
+      "AI-assisted workflow":            "Research involved AI-synthetic interviews to simulate user access. A practical AI-assisted method, used because the team could not reach enough real users for a full-scale study."
+    },
+    "tripair": {
+      "Research and problem solving":    "Research-led: informal interviews, surveys, and travel stories shaped the problem framing before any design.",
+      "Product thinking and user flows": "Two adaptive flows for three audience groups: pre-trip travelers, on-the-road travelers and social locals.",
+      "UI quality and visual craft":     "High-fidelity mobile UI with strong visual hierarchy, swipe-based matching, and map-based discovery screens.",
+      "Complex systems":                 "Balances three audience groups with one coherent product architecture.",
+      "Speed and execution":             "Academic project taken from research to a high-fidelity prototype.",
+      "Teamwork and delivery":           "Three-designer team with shared research and split screen ownership. Kept consistent through regular critique."
+    },
+    "stockvolution": {
+      "Research and problem solving":    "Started from an inherited broken product state. Audited what was missing before redesigning anything.",
+      "Product thinking and user flows": "Rebuilt the full end-to-end journey: entry → strategy creation → generation → results → next action.",
+      "UI quality and visual craft":     "Data-dense UI redesigned for clarity and beginner-friendly access without dumbing down the product.",
+      "Complex systems":                 "Sole designer in a 2-week hackathon with inherited code, no PM, and a technically complex no-code trading product.",
+      "Speed and execution":             "Used Loveable to generate a coded baseline, then audited and refined in Figma, within a two-week hackathon.",
+      "Teamwork and delivery":           "Sole designer coordinating directly with 3 developers and delivering developer-ready screens with interaction notes.",
+      "AI-assisted workflow":            "Used Loveable to generate a coded baseline, then audited and refined in Figma. The main experience was redesigned in two weeks with AI tooling."
+    }
+  },
+
+  "follow_up_questions": {
+    "innopark": [
+      "How did Michael handle designing for three different user roles in InnoPark?",
+      "What research method did Michael use when he couldn't access real users?",
+      "How did Michael structure the information architecture across roles?"
+    ],
+    "tripair": [
+      "What did Michael personally own in the Tripair project?",
+      "How were Tripair's three audience groups defined?",
+      "What drove the adaptive flow logic in Tripair?"
+    ],
+    "stockvolution": [
+      "How did Michael use AI tools to move fast in the Stockvolution hackathon?",
+      "What was Michael's role as the only designer on a team without a PM?",
+      "How was the inherited product audited, and how was the AI-generated design reviewed?"
+    ]
+  }
+}

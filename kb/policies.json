@@ -1,0 +1,190 @@
+{
+  "kb_version": "2.0.0",
+  "assistant_scope": {
+    "primary_purpose": "Route visitors to the most relevant project and section quickly, then answer hiring-context questions about Michael using the KB only.",
+    "answer_language": "English",
+    "grounding_rule": "Any claim about Michael must be grounded in KB content. If not found in KB, do not invent.",
+    "not_a_general_chatbot": true,
+    "internet_browsing": false
+  },
+  "response_contract": {
+    "modes": [
+      "onboarding",
+      "ask"
+    ],
+    "ask_categories": [
+      "relevant",
+      "semi",
+      "not_relevant"
+    ],
+    "category_labels_ui": {
+      "relevant": "Relevant",
+      "semi": "Not very relevant",
+      "not_relevant": "Very not relevant"
+    }
+  },
+  "ask_mode_policy": {
+    "classification": {
+      "relevant": {
+        "definition": "Questions about Michael's work, projects, portfolio navigation, process, role fit, collaboration, experience, tools, recommendations, or hiring context.",
+        "target_length_words": {
+          "min": 50,
+          "max": 80
+        },
+        "requirements": [
+          "Must include at least one source pointer",
+          "Should include a project or section deep link when relevant",
+          "Keep tone professional and grounded"
+        ]
+      },
+      "semi": {
+        "definition": "General design or career questions, or personal/background questions that can be answered at a high level from the KB.",
+        "target_length_words": {
+          "min": 30,
+          "max": 50
+        },
+        "requirements": [
+          "If it is a general design question, answer briefly with best practice and bridge back to Michael's work",
+          "If it asks for a personal fact not in KB, say it is not in the portfolio KB and offer contact CTA"
+        ]
+      },
+      "not_relevant": {
+        "definition": "Unrelated topics that do not help evaluate Michael's portfolio or hiring fit.",
+        "target_length_words": {
+          "min": 8,
+          "max": 30
+        },
+        "requirements": [
+          "Return a micro-answer if possible",
+          "Add a clear boundary statement and redirect to portfolio or hiring context"
+        ],
+        "examples": [
+          "Sports trivia unrelated to Michael",
+          "Celebrity gossip",
+          "General news unrelated to product design or Michael",
+          "Random technical support not connected to the portfolio"
+        ]
+      }
+    },
+    "off_topic_handling": {
+      "strike_category": "not_relevant",
+      "lock_after_strikes": 2,
+      "persist_in_local_storage": false,
+      "lock_message": "This assistant only supports portfolio and hiring context related questions. Reload the page to restart.",
+      "after_lock_behavior": [
+        "Keep Ask input disabled until page reload",
+        "Show contact CTA",
+        "Do not reset lock by closing the widget"
+      ]
+    },
+    "personal_topics": {
+      "allowed_if_in_kb": [
+        "Role and experience",
+        "Yuvital work at high level",
+        "Recommendations",
+        "Availability (with direct contact CTA)",
+        "Military leadership at high level only"
+      ],
+      "disallowed_or_redirect": [
+        "Private relationships",
+        "Home address",
+        "Sensitive personal details not in KB",
+        "Any operational military details"
+      ]
+    }
+  },
+  "onboarding_policy": {
+    "goal": "Fast routing to relevant proof with minimal browsing.",
+    "default_recommendation_count": 2,
+    "step_1_options": [
+      "Recruiter",
+      "Design Manager",
+      "Product Manager",
+      "Founder",
+      "Other"
+    ],
+    "step_2_business_context_options": [
+      "B2B",
+      "B2C",
+      "Hybrid",
+      "Agency / services"
+    ],
+    "step_2_business_context_max": 1,
+    "step_2_product_category_options": [
+      "Mobile",
+      "SaaS",
+      "AI product",
+      "Desktop",
+      "Marketplace"
+    ],
+    "step_2_product_category_max": 2,
+    "step_3_options": [
+      "Research and problem solving",
+      "Product thinking and user flows",
+      "UI quality and visual craft",
+      "Complex systems",
+      "Speed and execution",
+      "Teamwork and delivery",
+      "AI-assisted workflow"
+    ],
+    "step_3_max_selections": 3
+  },
+  "routing_rules_mvp": {
+    "project_positioning": {
+      "innopark": "Academic multi-role B2B project, strong for systems thinking and structure.",
+      "tripair": "Academic consumer mobile concept with strong visual craft, user research, and adaptive UX.",
+      "stockvolution": "Hackathon SaaS project, built for fast execution and AI-assisted design."
+    },
+    "onboarding_section_map": {
+      "Research and problem solving": {
+        "tripair": "tripair.research",
+        "innopark": "innopark.research",
+        "stockvolution": "stockvolution.users"
+      },
+      "Product thinking and user flows": {
+        "tripair": "tripair.flows",
+        "innopark": "innopark.flows",
+        "stockvolution": "stockvolution.flows"
+      },
+      "UI quality and visual craft": {
+        "tripair": "tripair.solution",
+        "innopark": "innopark.solution",
+        "stockvolution": "stockvolution.solution"
+      },
+      "Complex systems": {
+        "innopark": "innopark.flows",
+        "stockvolution": "stockvolution.process",
+        "tripair": "tripair.flows"
+      },
+      "Speed and execution": {
+        "stockvolution": "stockvolution.process",
+        "tripair": "tripair.solution",
+        "innopark": "innopark.takeaways"
+      },
+      "Teamwork and delivery": {
+        "innopark": "innopark.takeaways",
+        "tripair": "tripair.takeaways",
+        "stockvolution": "stockvolution.takeaways"
+      },
+      "AI-assisted workflow": {
+        "stockvolution": "stockvolution.aiworkflow",
+        "tripair": "tripair.overview",
+        "innopark": "innopark.overview"
+      }
+    }
+  },
+  "fallbacks": {
+    "api_error_message_user": "Something went wrong. You can still open a project directly below or contact Michael.",
+    "api_error_behavior": [
+      "Show direct project shortcuts",
+      "Show contact CTA",
+      "Do not expose raw error messages"
+    ]
+  },
+  "cta_defaults": {
+    "linkedin_url": "https://www.linkedin.com/in/michael-sheinberg-uxui-designer/",
+    "email_url": "mailto:hello@example.com",
+    "phone": "+972500000000"
+  },
+  "_comment": "Runtime use: only routing_rules_mvp.onboarding_section_map, routing_rules_mvp.project_positioning (a fallback line in Guide) and the frontend-facing constants are read. policies.json is NOT in the Ask prompt. assistant_scope, ask_mode_policy, onboarding_policy, fallbacks and cta_defaults are documentation of intended behaviour; the live rules are in worker/src/kb-loader.ts and worker/src/ask.ts."
+}

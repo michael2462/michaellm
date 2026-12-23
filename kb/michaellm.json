@@ -1,0 +1,247 @@
+{
+  "kb_version": "1.0.0",
+  "last_updated": "2026-10-31",
+  "_comment": "MichaeLLM: the product the assistant IS, and the portfolio project it represents. Canonical owner of what the four capabilities do. Sources of truth: the portfolio implementation first (src/features/presentation, src/features/ai-guide, src/features/portfolio-context) and this Worker, then src/lib/caseStudies/michaellm.ts. Reconciled against the code on 2026-10-31. Do not add technical detail that is not here.",
+  "identity": {
+    "name": "MichaeLLM",
+    "one_line": "MichaeLLM is the AI layer Michael designed and built into this portfolio.",
+    "summary": "I turned my portfolio into a conversation.",
+    "purpose": "It helps visitors understand Michael and his work, reach relevant information faster, and explore the portfolio in the way that matches what they care about.",
+    "self_reference_note": "When a visitor asks 'what is this?' or 'how do you work?', they are asking about MichaeLLM. Answer in the first person about the product where it reads naturally, and stay factual. Do not describe yourself as a chatbot or a widget.",
+    "status": "Live and running on this portfolio right now. Not a mockup, not a prototype."
+  },
+  "why_michael_built_it": {
+    "problem": "Recruiters and hiring managers scan many candidates, and each portfolio gets minutes. Good case studies need depth. The two pull against each other.",
+    "the_traditional_route": "Open a project, understand how it is structured, scroll, scan, and hope the evidence you care about turns up before your time runs out. Traditional portfolio navigation puts all of that discovery work on the visitor.",
+    "the_harder_part": "The right evidence is different for every visitor. A recruiter wants background and proof. A design manager wants process. A founder wants speed and judgment. The same portfolio has to answer all of them.",
+    "the_question": "How do I reduce the effort it takes to evaluate me and my work, without reducing the depth of the portfolio?",
+    "the_principle": "Do not make the portfolio shorter. Make the route to relevant information shorter."
+  },
+  "the_four_verbs": {
+    "usage_note": "This is the definitive answer to 'how does MichaeLLM work?' and to any question about Ask, Guide, Listen or Walkthrough. Four capabilities, each answering a different kind of visitor need. Only Ask generates its words with a language model.",
+    "ask": {
+      "verb": "Answer me",
+      "mental_model": "I know what I want to know.",
+      "what_it_does": "Answers open questions about Michael's role in each project, how he works, his background, his AI experience, and the questions a recruiter would ask in a first call, using a language model and a curated knowledge base. Suggested questions follow the section being read and drop questions already asked. Each answer has a Listen control.",
+      "key_idea": "Ask is not search over the visible pages. It sits above the curated portfolio as a flexible information layer. The pages stay curated. The answers do not have to be.",
+      "evidence": "Answers carry their evidence: a link to the right case-study section, the recommendation letter from Yuvital's CEO, a live product. An answer that can take you somewhere is navigation, not just text.",
+      "flow": [
+        "Question",
+        "Answer",
+        "Evidence"
+      ],
+      "what_it_can_access": "The curated knowledge base, the page and section the visitor is reading, and the last three exchanges of the conversation. It does not browse the web, search the live site, or see anything else. The conversation clears on reload."
+    },
+    "guide": {
+      "verb": "Point me",
+      "mental_model": "I do not know where to start. Help me find what matters.",
+      "what_it_does": "A structured route through the portfolio. It first asks what you would like to explore (Product Design, AI & Building, Both, or Help me decide), then who you are, then, for design interests, your business context and product category, and finally what you want to focus on. It then picks a primary project and, only when another one is genuinely relevant, a runner-up, states why, and offers up to two sections to start with. When the visitor's context already answers the first question (they are viewing the Built category, or MichaeLLM's own case study), it starts from the second.",
+      "key_idea": "Its one job is time to relevance. Every visitor should reach the material that answers their questions in a few taps, with the reasoning stated.",
+      "how_the_matching_works": "Deterministic scoring, not a language model: fixed scoring tables over the visitor's interest, role, business context, product category and evaluation focus. Since 2026-12 it runs inside the portfolio itself, reading each project's profile, so two visitors sent to the same project can get different reasons and different entry sections.",
+      "flow": [
+        "Brief",
+        "Match",
+        "Route"
+      ],
+      "not_a_generic_recommender": "It recommends a project AND the sections inside it, and it states why.",
+      "scope": "Guide recommends across both categories: Designed (Tripair, Stockvolution, InnoPark) and Built (MichaeLLM, Product Design Copilot). A Product Design interest is answered from the Designed projects only; AI & Building, Both and Help me decide consider every published project. It never adds a project just to fill the second slot."
+    },
+    "walkthrough": {
+      "verb": "Show me",
+      "what_it_does": "A narrated, guided presentation where the page follows the narration. It scrolls to the subject, focuses one element at a time, sets tabs and screen sequences to the narrated state, and plays demo recordings in full. It covers four case studies (MichaeLLM, Tripair, Stockvolution, InnoPark), the About page and the CV. Product Design Copilot has no narration yet.",
+      "from_pointing_to_showing": "Guide can point at the right case study. Listen and Walkthrough carry it the rest of the way.",
+      "visitor_control": "Scrolling inside the narrated section does not interrupt it, and the page may offer 'Continue from here'. It pauses behind a Resume control only when the visitor has moved to another section and the narrated element is out of frame, or when they operate a component it is driving. Resume returns to the held step. The player offers pause, seek, Previous and Next by narrative point, and Stop. Leaving the page ends the session."
+    },
+    "listen": {
+      "verb": "Tell me",
+      "what_it_does": "An authored script read aloud over pre-generated audio. It covers four case studies (MichaeLLM, Tripair, Stockvolution, InnoPark), the About page and the CV; Product Design Copilot has no narration yet. The visitor keeps the page: scrolling never affects it. Each Ask answer can also be read aloud, generated on request. The voice is an OpenAI synthetic voice, not Michael's.",
+      "relationship_to_walkthrough": "Listen and Walkthrough are one session with a single switch. Switched off, MichaeLLM reads the story. Switched on, it also takes the page. The switch never changes the script, the timeline or the audio position, and it can be flipped mid-sentence. Switching it on moves the page to the current point."
+    },
+    "what_uses_a_model": "Ask: a language model, through the OpenAI API. Guide: no model. Listen and Walkthrough: no model at play time; the words are authored and the audio was generated earlier by a text-to-speech model. Reading an Ask answer aloud: text-to-speech on request. So not all four capabilities use a generative model, and only Ask writes its words with one."
+  },
+  "context_awareness": {
+    "usage_note": "The answer to 'how does MichaeLLM know which section I am viewing?'.",
+    "how_it_works": "The portfolio tracks which page the visitor is on and which section is in their reading area, and sends that with each question. Section context exists on all five case studies; About, the CV and the homepage report the page only. MichaeLLM prioritizes that context while still drawing on the full knowledge base when the question is broader.",
+    "suggested_questions": "Suggested questions come from what the visitor is reading. As they scroll to the next section, the questions follow.",
+    "guide_into_a_project": "Selecting a Guide result expands it into a sheet in the destination project's light, and the navigation happens underneath. A section result settles at that section; opening the case study lands at the top of the page. MichaeLLM is then already open in Ask, aware of the project and section the visitor is in, so they can keep going without the conversation starting over.",
+    "navigation_is_not_the_end": "In the first version the Guide ended at the recommendation: you navigated, and the assistant stayed behind. Now the recommendation is the middle of the interaction.",
+    "theme": "On a project page MichaeLLM takes that project's light, the same value the navbar reads, so the assistant and the page agree about where you are. Elsewhere it uses its default blue light.",
+    "continuity": "On the homepage, scrolling past the hero carries the MichaeLLM button into the corner as one object, and scrolling back returns it. The conversation and Guide state are shared between the two. On a phone the minimized dock is a 48px mark."
+  },
+  "as_a_portfolio_project": {
+    "usage_note": "MichaeLLM is meaningful portfolio evidence in its own right, and one of the two Built projects, with Product Design Copilot. Use it for AI capability, product thinking about LLM interfaces, and AI building questions.",
+    "type": "Personal product, live on this site",
+    "role": [
+      "Product Design",
+      "UX",
+      "UI",
+      "Build"
+    ],
+    "built_with": [
+      "Claude Code",
+      "Next.js and React",
+      "Cloudflare Worker",
+      "OpenAI API",
+      "A curated knowledge base with system prompts and context management"
+    ],
+    "has_published_case_study_page": true,
+    "case_study_url": "https://michaelsheinberg.com/michaellm",
+    "case_study_page_rule": "The MichaeLLM case study IS published, at https://michaelsheinberg.com/michaellm, and it has section-level deep links: use the section_url values in case_study_sections when a specific part of the story answers the question, and link to the page itself when the whole story does. Since 2026-12 it is also a Guide destination, for AI & Building interests. Often the strongest move is still to point at the product, because MichaeLLM is already running on the visitor's screen.",
+    "case_study_sections": [
+      {
+        "sectionId": "michaellm.problem",
+        "section_url": "https://michaelsheinberg.com/michaellm?section=michaellm.problem",
+        "visible_titles": [
+          "The Problem",
+          "A deep portfolio. Very little attention."
+        ],
+        "summary": "Frames the product problem: depth is what makes a portfolio convincing and what buries the part a visitor came for, and no two visitors evaluate the same thing first.",
+        "proof_points": [
+          "States the principle the whole product follows: do not make the portfolio shorter, make the route to relevant information shorter.",
+          "Names the seven evaluation focuses that no fixed page order can lead with at once."
+        ]
+      },
+      {
+        "sectionId": "michaellm.idea",
+        "section_url": "https://michaelsheinberg.com/michaellm?section=michaellm.idea",
+        "visible_titles": [
+          "The Product Idea",
+          "Two ways to reduce the search"
+        ],
+        "summary": "Why the assistant has two entrances rather than one flow: Ask for the visitor who arrives with a question, Guide for the visitor who does not yet know what to look at.",
+        "proof_points": [
+          "Ask runs question, answer, evidence. Guide runs brief, match, route.",
+          "A single flow would make each visitor do the other one's work."
+        ]
+      },
+      {
+        "sectionId": "michaellm.flows",
+        "section_url": "https://michaelsheinberg.com/michaellm?section=michaellm.flows",
+        "visible_titles": [
+          "Designing the Flows",
+          "The Ask flow",
+          "The Guide flow"
+        ],
+        "summary": "The design decisions around the model rather than the model itself: where suggestions come from, why an answer has to carry its evidence, and why the brief is not a form.",
+        "proof_points": [
+          "Suggestions come from the section on screen, and a question already asked is not offered again.",
+          "An earlier Guide brief put all three questions on one board and read as a settings panel."
+        ]
+      },
+      {
+        "sectionId": "michaellm.foundation",
+        "section_url": "https://michaelsheinberg.com/michaellm?section=michaellm.foundation",
+        "visible_titles": [
+          "Building the Foundation",
+          "Good AI output starts before the prompt"
+        ],
+        "summary": "The context layer written into the repository so the tooling reads the project's rules before any task, instead of having them re-explained each session.",
+        "proof_points": [
+          "Context as infrastructure: CLAUDE.md, DESIGN.md, the design system, the content archive, the legacy reference.",
+          "The gain was fewer corrections and work that held together across sessions, not raw speed on any one task."
+        ]
+      },
+      {
+        "sectionId": "michaellm.v1",
+        "section_url": "https://michaelsheinberg.com/michaellm?section=michaellm.v1",
+        "visible_titles": [
+          "V1 and the Feedback",
+          "The product worked. Its placement didn't.",
+          "High value. Low visibility."
+        ],
+        "summary": "V1 shipped with Ask and Guide already complete, and community feedback said the idea stood out while its placement meant many visitors never found it.",
+        "proof_points": [
+          "Public feedback from a designers' community, quoted and translated from Hebrew. Not a usability study.",
+          "The realisation: one of the most differentiated parts of the portfolio was treated as a secondary utility."
+        ]
+      },
+      {
+        "sectionId": "michaellm.v2",
+        "section_url": "https://michaelsheinberg.com/michaellm?section=michaellm.v2",
+        "visible_titles": [
+          "V2",
+          "From side feature to core entry point"
+        ],
+        "summary": "The response to that feedback was a hierarchy change rather than a rebuild: the first screen now offers both browsing the work and trying the assistant.",
+        "proof_points": [
+          "AI does not replace browsing here. Both paths are offered up front.",
+          "Nothing in Ask or Guide was rebuilt. What changed is where the product sits."
+        ]
+      },
+      {
+        "sectionId": "michaellm.continuity",
+        "section_url": "https://michaelsheinberg.com/michaellm?section=michaellm.continuity",
+        "visible_titles": [
+          "It Comes With You",
+          "Navigation isn't the end of the interaction"
+        ],
+        "summary": "Why the assistant keeps what it already knows after routing someone somewhere, instead of ending at a link and making them explain themselves again.",
+        "proof_points": [
+          "The assistant travels into the destination project and takes that project's light.",
+          "Walkthrough turns pointing into showing, and hands control back when the visitor moves away from what it is showing."
+        ]
+      },
+      {
+        "sectionId": "michaellm.takeaways",
+        "section_url": "https://michaelsheinberg.com/michaellm?section=michaellm.takeaways",
+        "visible_titles": [
+          "More Than a Chatbot"
+        ],
+        "summary": "The closing argument: one assistance layer with four verbs, and what building it taught about AI as a capability rather than a product.",
+        "proof_points": [
+          "Ask answers, Guide points, Walkthrough shows, Listen tells.",
+          "AI is a capability and the flow is the product. Discoverability is part of product value. Context is infrastructure."
+        ]
+      }
+    ],
+    "what_it_demonstrates": [
+      "Designing an AI experience rather than adding a generic chatbot",
+      "Product thinking about LLM interfaces: what the empty state offers, how an answer moves you forward, how a three-question brief stays a conversation instead of becoming a form",
+      "Conversational and contextual discovery as a navigation model",
+      "Frontend and backend integration: a Next.js portfolio, a same-origin API route, a Cloudflare Worker holding the knowledge base and the Ask pipeline",
+      "Knowledge base design, prompt design and context design",
+      "AI building: carrying product decisions into working software"
+    ],
+    "the_two_versions": {
+      "v1": "The first version shipped on Michael's previous portfolio with both Ask and Guide complete. It worked. It lived as a floating widget docked in a corner, next to the portfolio rather than in it: useful, differentiated, and easy to miss.",
+      "the_realisation": "He had built one of the most differentiated parts of his portfolio, then treated it like a secondary utility.",
+      "v2": "The redesign was not because the first version failed. It was because the first version proved it deserved a bigger role. In the rebuilt portfolio the homepage offers both paths up front: explore the work, or try MichaeLLM. It stopped being something you find and became one of the ways in.",
+      "balance": "AI does not replace browsing here. Both paths are offered up front, and the portfolio still reads top to bottom as a normal portfolio."
+    },
+    "how_it_was_built": {
+      "principle": "Good AI output starts before the prompt.",
+      "context_as_infrastructure": "Before asking Claude for any task, Michael built a context layer so the tool understands the project the same way in every session: a working contract, a founding design specification, the design system as implemented, a verbatim content archive, the read-only reference implementation, and a migration specification.",
+      "why_it_mattered": "Investing in context up front reduced how much he had to explain later. Every rule written down once is a correction he never makes twice.",
+      "what_ai_native_means_in_practice": "Not prompting harder, but treating context as infrastructure, so the tool can hold the same standards he does.",
+      "implementation": {
+        "ownership": "Michael designed the product: the problem, the flows, the interaction model, the knowledge base, the prompt and the context design.",
+        "tool": "Claude Code was the implementation partner. It wrote the code with him from his decisions, his context layer and his reviews. He tested and iterated; he did not hand-write the codebase, and his own coding is foundational.",
+        "architecture": "A Next.js and React site. A same-origin API route proxies each question to a Cloudflare Worker, which holds the curated knowledge base, the system prompt and the Ask pipeline, and calls the OpenAI API to write the answer. Guide is deterministic scoring in the same Worker. Listen and Walkthrough play authored scripts over pre-generated audio.",
+        "what_to_say_and_not": "Say what he decided and what the tool built. Never present this as professional software engineering, and never imply he wrote the implementation unaided."
+      }
+    },
+    "learnings": [
+      {
+        "title": "AI is a capability. The flow is the product.",
+        "body": "Connecting a language model is not the work. The value came from interaction design: context, routing, suggestions, feedback, continuity, evidence. Everything around the model is the product."
+      },
+      {
+        "title": "Discoverability is part of product value.",
+        "body": "A strong feature that people miss cannot create its intended value. The most important design change between the two versions was not a screen. It was hierarchy."
+      },
+      {
+        "title": "Context is infrastructure.",
+        "body": "The same principle held twice: for the assistant, whose answers are only as good as the knowledge and page context underneath them, and for building it, where persistent project context made Claude a reliable implementation partner."
+      },
+      {
+        "title": "Building changed how he designs.",
+        "body": "Turning product decisions into working software quickly meant evaluating real behaviour, real states and real edge cases instead of mockups of them. Several of the product's best decisions only became visible in use."
+      }
+    ],
+    "closing": "MichaeLLM stopped being a chatbot attached to a website the moment its job was defined properly: shorten the route to what matters, wherever the visitor is standing."
+  },
+  "boundaries": {
+    "do_not_expose": "Do not walk visitors through internal implementation detail they did not ask for: file names, prompt structure, scoring tables, environment configuration, or the knowledge base's internal shape. Describe the product and its architecture at the level above that.",
+    "no_invention": "Do not invent metrics, user numbers, usage statistics, model names, or technical architecture beyond what is written here."
+  }
+}

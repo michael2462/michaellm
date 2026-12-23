@@ -1,0 +1,38 @@
+{
+  "kb_version": "1.0.0",
+  "last_updated": "2026-10-31",
+  "_comment": "The canonical registry of documents a visitor can open to verify a claim. Every document URL the assistant may use lives here and nowhere else in the knowledge base. Its ids and URLs must match src/lib/evidence.ts in the portfolio repository: run `npm run check:evidence -- --worker <this project>` there. 'topic' decides which questions may carry the link. A document proves only what 'proves' states. Nothing here proves proficiency in an individual skill.",
+  "documents": [
+    {
+      "id": "hackeru-uxui-certificate",
+      "kind": "certificate",
+      "topic": "education",
+      "url": "https://michaelsheinberg.com/documents/certificates/hackeru-uxui-certificate.pdf",
+      "supports": "education.product-graphic-design-diploma",
+      "mention": "HackerU",
+      "not_for": ["Complex Systems"],
+      "link_label": "Product and Graphic Design studies at HackerU",
+      "proves": "Completion of a Graphic Design course with a specialization in UX/UI, 583 academic hours, July 22, 2024."
+    },
+    {
+      "id": "analiza-ai-certificate",
+      "kind": "certificate",
+      "topic": "education",
+      "url": "https://michaelsheinberg.com/documents/certificates/analiza-ai-certificate.pdf",
+      "supports": "education.ai-engineering-automation",
+      "mention": "Analiza",
+      "link_label": "AI Solutions Development training at Analiza College",
+      "proves": "Completion of the AI Solutions Development course, 335 study hours, June 25 to September 10, 2026, all study requirements met."
+    },
+    {
+      "id": "yuvital-recommendation",
+      "kind": "recommendation",
+      "topic": "recommendation",
+      "url": "https://drive.google.com/file/d/1EfFAKSof4Fvb0hAkx8dKkyOLPXMKIL-e/view?usp=sharing",
+      "supports": "experience.yuvital.recommendations",
+      "mention": "recommendation letter",
+      "link_label": "recommendation letter",
+      "proves": "A written recommendation from a former manager, CEO of Yuvital."
+    }
+  ]
+}

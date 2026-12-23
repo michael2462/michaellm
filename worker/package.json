@@ -1,0 +1,22 @@
+{
+  "name": "michael-portfolio-worker",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Cloudflare Worker proxy — /api/chat endpoint for the portfolio chatbot",
+  "scripts": {
+    "generate": "node scripts/generate-kb.js",
+    "pretypecheck": "node scripts/generate-kb.js",
+    "dev": "npm run generate && wrangler dev --local",
+    "deploy": "npm run check && wrangler deploy",
+    "typecheck": "tsc --noEmit",
+    "check:kb": "node scripts/check-kb.mjs",
+    "test": "node --test \"test/*.test.mjs\"",
+    "check": "npm run generate && npm run check:kb && tsc --noEmit && npm test",
+    "eval": "node eval/run.mjs"
+  },
+  "devDependencies": {
+    "@cloudflare/workers-types": "^4.20240909.0",
+    "typescript": "^5.5.3",
+    "wrangler": "^3.75.0"
+  }
+}

@@ -1,0 +1,514 @@
+{
+  "_comment": "GENERATED from the portfolio repository by scripts/export-portfolio-catalog.mjs. Do not edit here: change the portfolio's content.ts / workCategories.ts / projectProfiles.ts and export again.",
+  "usage_note": "How the portfolio organises its work, and what each project demonstrates. The homepage shows the work in two categories, Designed and Built; a category names a project's PRIMARY contribution, and a Built project still carries real product and UX design work. Use the skills and technologies lists exactly as written: never add a technology a project does not list, and keep the contribution wording (designed, built with AI assistance, configured, integrated) as precise as it is here.",
+  "default_category": "designed",
+  "categories": [
+    {
+      "id": "designed",
+      "label": "Designed",
+      "meaning": "Projects where Michael's primary contribution was product design: product thinking, UX research, information architecture, interaction design and interface design.",
+      "homepage_url": "https://michaelsheinberg.com/#work",
+      "projects": [
+        "tripair",
+        "stockvolution",
+        "innopark"
+      ]
+    },
+    {
+      "id": "built",
+      "label": "Built",
+      "meaning": "Projects Michael took from concept to a functioning implementation, designing the product and building it with AI-assisted development, technical architecture and integrations. A Built project still carries real product and UX design work.",
+      "homepage_url": "https://michaelsheinberg.com/?work=built#work",
+      "projects": [
+        "michaellm",
+        "copilot"
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "id": "tripair",
+      "title": "Tripair",
+      "aliases": [],
+      "category": "designed",
+      "homepage_description": "Designing Human Connection Through Travel",
+      "tags": [
+        "Mobile App",
+        "B2C",
+        "Prototyping",
+        "UX",
+        "UI",
+        "Research"
+      ],
+      "kind": "Academic project",
+      "disciplines": [
+        "product-design"
+      ],
+      "status": {
+        "published": true,
+        "liveProduct": false,
+        "note": "Academic concept with a designed prototype. Never shipped, no users, no outcomes or metrics."
+      },
+      "live_product": false,
+      "live_url": null,
+      "contribution": "UX/UI Designer in a team of three: research and goal-setting together, then execution split by screen ownership with regular critique.",
+      "team": "3 designers",
+      "skills": [
+        "UX research",
+        "Audience definition",
+        "Adaptive user flows",
+        "Mobile UI design",
+        "Visual language",
+        "Prototyping"
+      ],
+      "technologies": [
+        "Figma"
+      ],
+      "summary": "A mobile app concept that helps travelers and locals discover compatible people and social meetups, before a trip or in real time during it.",
+      "positioning": "Academic consumer mobile concept with strong visual craft, user research, and adaptive UX.",
+      "case_study_url": "https://michaelsheinberg.com/tripair",
+      "case_study_title": "Tripair",
+      "sections": [
+        {
+          "sectionId": "tripair.overview",
+          "title": "The Spark",
+          "summary": "The travel-social gap that established Tripair's product opportunity.",
+          "section_url": "https://michaelsheinberg.com/tripair?section=tripair.overview",
+          "anchor_url": "https://michaelsheinberg.com/tripair#the-spark"
+        },
+        {
+          "sectionId": "tripair.research",
+          "title": "Research",
+          "summary": "Traveler research, interviews, and the findings that redirected the product.",
+          "section_url": "https://michaelsheinberg.com/tripair?section=tripair.research",
+          "anchor_url": "https://michaelsheinberg.com/tripair#research"
+        },
+        {
+          "sectionId": "tripair.users",
+          "title": "Audience Overview",
+          "summary": "The traveler traits and behaviors that defined Tripair's primary audience.",
+          "section_url": "https://michaelsheinberg.com/tripair?section=tripair.users",
+          "anchor_url": "https://michaelsheinberg.com/tripair#audience"
+        },
+        {
+          "sectionId": "tripair.flows",
+          "title": "Adaptive User Flows",
+          "summary": "Distinct flows for planned travel and in-the-moment discovery.",
+          "section_url": "https://michaelsheinberg.com/tripair?section=tripair.flows",
+          "anchor_url": "https://michaelsheinberg.com/tripair#user-flows"
+        },
+        {
+          "sectionId": "tripair.solution",
+          "title": "From Needs to Solutions",
+          "summary": "How research needs became product features, decisions, and safeguards.",
+          "section_url": "https://michaelsheinberg.com/tripair?section=tripair.solution",
+          "anchor_url": "https://michaelsheinberg.com/tripair#solutions"
+        },
+        {
+          "sectionId": "tripair.takeaways",
+          "title": "Conclusion",
+          "summary": "The project's outcomes, lessons, and opportunities for continued work.",
+          "section_url": "https://michaelsheinberg.com/tripair?section=tripair.takeaways",
+          "anchor_url": "https://michaelsheinberg.com/tripair#conclusion"
+        }
+      ]
+    },
+    {
+      "id": "stockvolution",
+      "title": "Stockvolution",
+      "aliases": [],
+      "category": "designed",
+      "homepage_description": "Designing a No-Code Algo-Trading Experience from the Ground Up",
+      "tags": [
+        "Saas",
+        "B2C",
+        "Prototyping",
+        "UX",
+        "UI",
+        "Research",
+        "AI"
+      ],
+      "kind": "Hackathon UX/UI project",
+      "disciplines": [
+        "product-design"
+      ],
+      "status": {
+        "published": true,
+        "liveProduct": false,
+        "note": "Hackathon project built on an inherited product. Not a production trading platform and not launched commercially by Michael. No outcomes or metrics."
+      },
+      "live_product": false,
+      "live_url": null,
+      "contribution": "Sole Product Designer on a hackathon team with no PM: carried product thinking alongside design, and worked directly with three developers who implemented his designs. A team effort, not a solo build.",
+      "team": "1 product designer (Michael), 2 backend developers, 1 frontend developer",
+      "skills": [
+        "Product thinking",
+        "UX audit",
+        "End-to-end flow design",
+        "Data-dense UI",
+        "AI-assisted design workflow",
+        "Developer handoff"
+      ],
+      "technologies": [
+        "Figma",
+        "Loveable"
+      ],
+      "summary": "A hackathon project that reshaped a partially built no-code algorithmic trading platform into a clearer strategy-building experience for beginner and intermediate users.",
+      "positioning": "Hackathon SaaS project, built for fast execution and AI-assisted design.",
+      "case_study_url": "https://michaelsheinberg.com/stockvolution",
+      "case_study_title": "Stockvolution",
+      "sections": [
+        {
+          "sectionId": "stockvolution.overview",
+          "title": "The Starting Point",
+          "summary": "The original platform constraints and the challenge of making algorithmic trading usable.",
+          "section_url": "https://michaelsheinberg.com/stockvolution?section=stockvolution.overview",
+          "anchor_url": "https://michaelsheinberg.com/stockvolution#starting-point"
+        },
+        {
+          "sectionId": "stockvolution.users",
+          "title": "Understanding the Users",
+          "summary": "The experience levels, needs, and anxieties of Stockvolution's traders.",
+          "section_url": "https://michaelsheinberg.com/stockvolution?section=stockvolution.users",
+          "anchor_url": "https://michaelsheinberg.com/stockvolution#users"
+        },
+        {
+          "sectionId": "stockvolution.flows",
+          "title": "Mapping the Flow",
+          "summary": "The end-to-end path for creating, testing, and reviewing a trading strategy.",
+          "section_url": "https://michaelsheinberg.com/stockvolution?section=stockvolution.flows",
+          "anchor_url": "https://michaelsheinberg.com/stockvolution#mapping-the-flow"
+        },
+        {
+          "sectionId": "stockvolution.process",
+          "title": "Interface Audit",
+          "summary": "The hierarchy, terminology, cognitive-load, and onboarding issues found in the interface.",
+          "section_url": "https://michaelsheinberg.com/stockvolution?section=stockvolution.process",
+          "anchor_url": "https://michaelsheinberg.com/stockvolution#interface-audit"
+        },
+        {
+          "sectionId": "stockvolution.aiworkflow",
+          "title": "AI-Driven Kickstart",
+          "summary": "How a detailed AI prompt accelerated the first working product direction.",
+          "section_url": "https://michaelsheinberg.com/stockvolution?section=stockvolution.aiworkflow",
+          "anchor_url": "https://michaelsheinberg.com/stockvolution#ai-kickstart"
+        },
+        {
+          "sectionId": "stockvolution.solution",
+          "title": "The Final Product",
+          "summary": "The complete guided experience from landing through strategy results and review.",
+          "section_url": "https://michaelsheinberg.com/stockvolution?section=stockvolution.solution",
+          "anchor_url": "https://michaelsheinberg.com/stockvolution#final-product"
+        },
+        {
+          "sectionId": "stockvolution.takeaways",
+          "title": "Takeaways",
+          "summary": "Lessons about clarity, AI-assisted execution, and designer-developer collaboration.",
+          "section_url": "https://michaelsheinberg.com/stockvolution?section=stockvolution.takeaways",
+          "anchor_url": "https://michaelsheinberg.com/stockvolution#takeaways"
+        }
+      ]
+    },
+    {
+      "id": "innopark",
+      "title": "InnoPark",
+      "aliases": [],
+      "category": "designed",
+      "homepage_description": "A Unified Operating System for Amusement Parks",
+      "tags": [
+        "Saas",
+        "B2B",
+        "Prototyping",
+        "UX",
+        "UI",
+        "Complex Systems",
+        "Research"
+      ],
+      "kind": "Academic UX/UI project",
+      "disciplines": [
+        "product-design"
+      ],
+      "status": {
+        "published": true,
+        "liveProduct": false,
+        "note": "Academic project. Never deployed at a real park, no real users, no outcomes or metrics. Research used AI-powered synthetic users."
+      },
+      "live_product": false,
+      "live_url": null,
+      "contribution": "UX/UI Designer in a team of two designers.",
+      "team": "2 designers",
+      "skills": [
+        "Complex systems",
+        "Information architecture",
+        "Role-based UX",
+        "Research with synthetic users",
+        "Dashboard design"
+      ],
+      "technologies": [
+        "Figma"
+      ],
+      "summary": "A role-based operating system concept that fixes coordination breakdowns in amusement park operations caused by disconnected tools and missing real-time visibility.",
+      "positioning": "Academic multi-role B2B project, strong for systems thinking and structure.",
+      "case_study_url": "https://michaelsheinberg.com/innopark",
+      "case_study_title": "InnoPark",
+      "sections": [
+        {
+          "sectionId": "innopark.overview",
+          "title": "Behind the Fun: Chaos",
+          "summary": "The fragmented operational reality behind a large amusement park.",
+          "section_url": "https://michaelsheinberg.com/innopark?section=innopark.overview",
+          "anchor_url": "https://michaelsheinberg.com/innopark#overview"
+        },
+        {
+          "sectionId": "innopark.research",
+          "title": "Understanding the People Behind",
+          "summary": "The goals and working realities of managers, operators, and field teams.",
+          "section_url": "https://michaelsheinberg.com/innopark?section=innopark.research",
+          "anchor_url": "https://michaelsheinberg.com/innopark#people"
+        },
+        {
+          "sectionId": "innopark.flows",
+          "title": "Mapping the System's Spine",
+          "summary": "The shared information architecture connecting work across the park.",
+          "section_url": "https://michaelsheinberg.com/innopark?section=innopark.flows",
+          "anchor_url": "https://michaelsheinberg.com/innopark#spine"
+        },
+        {
+          "sectionId": "innopark.solution",
+          "title": "One System, Three Realities",
+          "summary": "Role-specific dashboards built on one shared operational system.",
+          "section_url": "https://michaelsheinberg.com/innopark?section=innopark.solution",
+          "anchor_url": "https://michaelsheinberg.com/innopark#dashboards"
+        },
+        {
+          "sectionId": "innopark.takeaways",
+          "title": "What This Project Taught Me",
+          "summary": "Lessons from designing a role-based system with dense operational data.",
+          "section_url": "https://michaelsheinberg.com/innopark?section=innopark.takeaways",
+          "anchor_url": "https://michaelsheinberg.com/innopark#takeaways"
+        }
+      ]
+    },
+    {
+      "id": "michaellm",
+      "title": "MichaeLLM",
+      "aliases": [],
+      "category": "built",
+      "homepage_description": "The AI Assistant I Designed and Built Into This Portfolio",
+      "tags": [
+        "AI Product",
+        "Conversational UX",
+        "Product Thinking",
+        "UX",
+        "UI",
+        "AI Integration",
+        "Knowledge Base"
+      ],
+      "kind": "Personal product, live on this site",
+      "disciplines": [
+        "ai-building",
+        "product-design"
+      ],
+      "status": {
+        "published": true,
+        "liveProduct": true,
+        "note": "Live and running on this portfolio. Not a mockup and not a commercial product."
+      },
+      "live_product": true,
+      "live_url": null,
+      "contribution": "Designed the product (the problem, the flows, the interaction model, the knowledge base, the prompt and the context design) and built it with Claude Code as the implementation partner. He tested and iterated; he did not hand-write the codebase, and his own coding is foundational.",
+      "team": "Solo, with Claude Code as the implementation partner",
+      "skills": [
+        "AI product design",
+        "Conversational UX",
+        "Knowledge base design",
+        "Prompt and context design",
+        "AI-assisted development",
+        "Frontend and backend integration"
+      ],
+      "technologies": [
+        "Claude Code",
+        "Next.js and React",
+        "Cloudflare Worker",
+        "OpenAI API",
+        "A curated knowledge base with system prompts and context management"
+      ],
+      "summary": "The AI layer Michael designed and built into this portfolio: Ask answers questions with evidence, Guide recommends where to start, and Listen and Walkthrough present the case studies. Visitors are using it on the site.",
+      "positioning": "A live AI product Michael designed and built: the strongest evidence for AI building and for product thinking about AI interfaces.",
+      "case_study_url": "https://michaelsheinberg.com/michaellm",
+      "case_study_title": "MichaeLLM",
+      "sections": [
+        {
+          "sectionId": "michaellm.problem",
+          "title": "The Problem",
+          "summary": "Why depth is what makes a portfolio convincing, and what buries the part you came for.",
+          "section_url": "https://michaelsheinberg.com/michaellm?section=michaellm.problem",
+          "anchor_url": "https://michaelsheinberg.com/michaellm#problem"
+        },
+        {
+          "sectionId": "michaellm.idea",
+          "title": "The Product Idea",
+          "summary": "Two entrances: one for the visitor who arrives with a question, one for the visitor who does not.",
+          "section_url": "https://michaelsheinberg.com/michaellm?section=michaellm.idea",
+          "anchor_url": "https://michaelsheinberg.com/michaellm#idea"
+        },
+        {
+          "sectionId": "michaellm.flows",
+          "title": "Designing the Flows",
+          "summary": "The decisions around the model: where suggestions come from, and why an answer has to carry its evidence.",
+          "section_url": "https://michaelsheinberg.com/michaellm?section=michaellm.flows",
+          "anchor_url": "https://michaelsheinberg.com/michaellm#flows"
+        },
+        {
+          "sectionId": "michaellm.foundation",
+          "title": "Building the Foundation",
+          "summary": "The context layer written into the repository, read before any task rather than re-explained each session.",
+          "section_url": "https://michaelsheinberg.com/michaellm?section=michaellm.foundation",
+          "anchor_url": "https://michaelsheinberg.com/michaellm#foundation"
+        },
+        {
+          "sectionId": "michaellm.v1",
+          "title": "V1 and the Feedback",
+          "summary": "A complete product that visitors could not find, and the community feedback that said so.",
+          "section_url": "https://michaelsheinberg.com/michaellm?section=michaellm.v1",
+          "anchor_url": "https://michaelsheinberg.com/michaellm#v1"
+        },
+        {
+          "sectionId": "michaellm.v2",
+          "title": "V2",
+          "summary": "Moving the assistant from a side feature to one of two paths offered at the front door.",
+          "section_url": "https://michaelsheinberg.com/michaellm?section=michaellm.v2",
+          "anchor_url": "https://michaelsheinberg.com/michaellm#v2"
+        },
+        {
+          "sectionId": "michaellm.continuity",
+          "title": "It Comes With You",
+          "summary": "Why the assistant keeps what it already knows after it has routed someone somewhere.",
+          "section_url": "https://michaelsheinberg.com/michaellm?section=michaellm.continuity",
+          "anchor_url": "https://michaelsheinberg.com/michaellm#with-you"
+        },
+        {
+          "sectionId": "michaellm.takeaways",
+          "title": "More Than a Chatbot",
+          "summary": "One assistance layer with four verbs, and what building it taught.",
+          "section_url": "https://michaelsheinberg.com/michaellm?section=michaellm.takeaways",
+          "anchor_url": "https://michaelsheinberg.com/michaellm#reflection"
+        }
+      ]
+    },
+    {
+      "id": "copilot",
+      "title": "Product Design Copilot",
+      "aliases": [
+        "Copilot",
+        "Design Copilot",
+        "Product Copilot",
+        "UX Copilot",
+        "Design review tool",
+        "Design review assistant",
+        "AI design assistant",
+        "UX feedback project",
+        "UX feedback tool",
+        "UX review assistant"
+      ],
+      "category": "built",
+      "homepage_description": "An AI assistant that brings professional UX knowledge into everyday design decisions",
+      "tags": [
+        "AI Product",
+        "UX Review",
+        "RAG",
+        "Python",
+        "LangGraph",
+        "Live Product"
+      ],
+      "kind": "Personal product started in an AI Engineering & Automation course, live",
+      "disciplines": [
+        "ai-building",
+        "product-design"
+      ],
+      "status": {
+        "published": true,
+        "liveProduct": true,
+        "note": "Live at copilot.michaelsheinberg.com. The UX Score is a heuristic estimate, and the assistant supports the designer's judgment rather than claiming to know how real users behave."
+      },
+      "live_product": true,
+      "live_url": "https://copilot.michaelsheinberg.com",
+      "contribution": "Product Designer and AI Builder: designed the product and its review experience, and made the architecture decisions (the technologies, the system architecture, the technical workflow and how it should behave). He developed it himself through its initial stages, then brought in Claude Code to continue the implementation and the detailed technical work.",
+      "team": "Michael, with Claude Code brought in later for the implementation",
+      "skills": [
+        "AI product design",
+        "Retrieval-Augmented Generation",
+        "AI workflow design",
+        "AI-assisted development"
+      ],
+      "technologies": [
+        "Python",
+        "Flask",
+        "LangGraph",
+        "OpenAI embeddings",
+        "Qdrant",
+        "n8n",
+        "Claude Code",
+        "Docker",
+        "Vercel",
+        "Neon Postgres",
+        "Google OAuth"
+      ],
+      "summary": "An AI assistant that brings professional UX knowledge into everyday design decisions: screenshot and text-based reviews, source-backed recommendations, visual research, a heuristic UX Score and saved conversations, grounded in a knowledge base of 82 Markdown documents across 11 UX domains.",
+      "positioning": "A live AI assistant for designers that Michael designed and built, grounded in a curated UX knowledge base.",
+      "case_study_url": "https://michaelsheinberg.com/copilot",
+      "case_study_title": "Product Design Copilot",
+      "sections": [
+        {
+          "sectionId": "copilot.problem",
+          "title": "Understanding the Problem",
+          "summary": "Where the project started (his AI Engineering studies) and the problem: finding the right UX guidance for a specific screen, and general-purpose answers that are generic or hard to verify.",
+          "section_url": "https://michaelsheinberg.com/copilot?section=copilot.problem",
+          "anchor_url": "https://michaelsheinberg.com/copilot#problem"
+        },
+        {
+          "sectionId": "copilot.solution",
+          "title": "The solution",
+          "summary": "The product as a second perspective: a review that names an issue, why it matters and what to change, with citations, supporting the designer's judgment rather than claiming to know how users behave.",
+          "section_url": "https://michaelsheinberg.com/copilot?section=copilot.solution",
+          "anchor_url": "https://michaelsheinberg.com/copilot#solution"
+        },
+        {
+          "sectionId": "copilot.system",
+          "title": "Designing and Building the System",
+          "summary": "The system as a whole: a RAG design in which a curated UX knowledge base and a verified AI workflow produce the review.",
+          "section_url": "https://michaelsheinberg.com/copilot?section=copilot.system",
+          "anchor_url": "https://michaelsheinberg.com/copilot#system"
+        },
+        {
+          "sectionId": "copilot.knowledge",
+          "title": "Creating the knowledge base",
+          "summary": "82 Markdown documents across 11 UX domains, embedded with OpenAI and indexed in Qdrant, searched before every answer.",
+          "section_url": "https://michaelsheinberg.com/copilot?section=copilot.knowledge",
+          "anchor_url": "https://michaelsheinberg.com/copilot#knowledge-base"
+        },
+        {
+          "sectionId": "copilot.workflow",
+          "title": "Designing the AI workflow",
+          "summary": "The Python, Flask and LangGraph workflow: scope check, clarification, retrieval, a structured review, then citation verification.",
+          "section_url": "https://michaelsheinberg.com/copilot?section=copilot.workflow",
+          "anchor_url": "https://michaelsheinberg.com/copilot#workflow"
+        },
+        {
+          "sectionId": "copilot.development",
+          "title": "Designing the AI workflow",
+          "summary": "How it was built: Flask connects the interface to the workflow, the n8n research was moved into Python, and Claude Code joined the development.",
+          "section_url": "https://michaelsheinberg.com/copilot?section=copilot.development",
+          "anchor_url": "https://michaelsheinberg.com/copilot#development"
+        },
+        {
+          "sectionId": "copilot.product",
+          "title": "The final product",
+          "summary": "The live application: screenshot and text reviews, source-backed recommendations, visual research, a heuristic UX Score and saved conversations.",
+          "section_url": "https://michaelsheinberg.com/copilot?section=copilot.product",
+          "anchor_url": "https://michaelsheinberg.com/copilot#product"
+        }
+      ]
+    }
+  ]
+}

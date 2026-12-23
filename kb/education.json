@@ -1,0 +1,267 @@
+{
+  "kb_version": "1.0.0",
+  "last_updated": "2026-10-31",
+  "_comment": "Education, courses, technical fundamentals and self-directed learning. Source of truth: Michael's approved 2026 CV (src/lib/cv.ts in the portfolio repository), the portfolio About page, Michael's own curriculum list of 2026-10-31 for the Analiza entry, and the two certificates themselves for every 'certificate' block. The 'kind' field on every entry is load-bearing: it is what stops a course being described as professional experience.",
+  "classification_rules": {
+    "usage_note": "Read this before answering ANY question about what Michael has studied, learned, or knows technically. These categories must never be collapsed into one another.",
+    "categories": {
+      "formal_education": "A diploma or a full programme of study at an institution.",
+      "professional_specialization": "A focused advanced course inside his professional discipline.",
+      "ai_and_technical_studies": "Structured study of AI implementation, automation and programming fundamentals. This is study, not employment.",
+      "self_directed_learning": "Learning by building. Real, and worth stating, but never a credential.",
+      "professional_experience": "Paid work for a company. Lives in the experience knowledge section, not here."
+    },
+    "hard_rules": [
+      "If something came from a course, call it a course. If it came from building a project, call it project work or self-directed learning. If it was paid work for a company, call it professional experience.",
+      "Never convert study into years of professional experience.",
+      "Never claim a certificate, credential, degree, grade, or completion status that is not stated in an entry below.",
+      "When an entry has no completion status recorded, do not invent one. Say what the studies covered and leave completion unstated.",
+      "An entry's 'title' is how the CV describes the studies. A 'certificate' block's 'official_title' is what was actually awarded. Never present a CV description as the awarded title.",
+      "A certificate proves completion, its official title, its hours and its dates. It lists no curriculum, so it never proves that Michael has any individual skill or level, and it is not evidence for a skill question."
+    ]
+  },
+  "education": [
+    {
+      "id": "ai-engineering-automation",
+      "kind": "ai_and_technical_studies",
+      "title": "AI Engineering and Automation Studies",
+      "institution": "Analiza College",
+      "dates": "2026",
+      "status": "Completed. Michael completed the course and met all of its study requirements.",
+      "certificate": {
+        "evidence_id": "analiza-ai-certificate",
+        "official_title": "AI Solutions Development",
+        "official_title_hebrew": "פיתוח פתרונות AI",
+        "issuer": "Analiza College",
+        "study_hours": 335,
+        "course_dates": "June 25, 2026 to September 10, 2026",
+        "completion": "Completed, all study requirements met"
+      },
+      "title_note": "'AI Engineering and Automation Studies' is the CV's broader description of this course. The certificate's official title is 'AI Solutions Development'. Asked for the qualification by name, use the official title.",
+      "curriculum": [
+        "AI-assisted development with Claude Code and Cursor",
+        "LLM fundamentals",
+        "Prompt engineering",
+        "Context engineering",
+        "RAG (retrieval augmented generation)",
+        "AI agents",
+        "MCP (Model Context Protocol)",
+        "Make and n8n",
+        "HTTP APIs and Postman",
+        "Python fundamentals",
+        "Flask and SQLite basics",
+        "Introductory SQL",
+        "Automation workflows"
+      ],
+      "relevance": "This is the study behind Michael's AI implementation and automation capability. It is the most direct answer to questions about what he has recently learned, or how he learned about RAG, agents, MCP, LLM APIs, Make, n8n, Python or SQL. It is training, and it sits alongside applied practice in the portfolio itself: Product Design Copilot began as his project in these studies, and MichaeLLM applies the same skills.",
+      "framing_rule": "Describe it as recent AI-focused training that he has been applying to real work. Do NOT describe him as an AI engineer, and do NOT present this course as professional AI engineering experience."
+    },
+    {
+      "id": "complex-systems-specialization",
+      "kind": "professional_specialization",
+      "title": "Specialization in Complex Systems Design",
+      "institution": "HackerU College",
+      "dates": "2024",
+      "certificate_note": "No certificate for this specialization is on file. The HackerU certificate belongs to the Product and Graphic Design Diploma entry and names a UX/UI specialization, not this one. Do not link it here, and do not say this specialization is documented.",
+      "curriculum": [
+        "Deep information architecture",
+        "Multi-role experiences",
+        "Edge cases",
+        "Scalable interaction patterns",
+        "Structuring large feature sets into clear flows and consistent UI behaviour"
+      ],
+      "relevance": "This is where Michael's complex-systems knowledge was formally studied. It is the correct primary answer for how he learned complex-system design, alongside InnoPark as the portfolio evidence that applies it.",
+      "framing_rule": "A specialization course inside product design, not a degree and not enterprise employment. Do not describe him as having years of professional enterprise systems experience."
+    },
+    {
+      "id": "product-graphic-design-diploma",
+      "kind": "formal_education",
+      "title": "Product and Graphic Design Diploma",
+      "institution": "HackerU College",
+      "dates": "2023 to 2024",
+      "status": "Completed successfully on July 22, 2024.",
+      "certificate": {
+        "evidence_id": "hackeru-uxui-certificate",
+        "official_title": "Graphic Design course with a specialization in UX/UI specification and interface design",
+        "official_title_hebrew": "קורס עיצוב גרפי עם התמחות באפיון ועיצוב ממשקים UX\\UI",
+        "issuer": "HackerU",
+        "academic_hours": 583,
+        "completion_date": "July 22, 2024",
+        "completion": "Completed successfully"
+      },
+      "title_note": "'Product and Graphic Design Diploma' is the CV's name for these studies. The certificate is a completion certificate with the official title above. It is what answers whether Michael has a UX/UI qualification.",
+      "curriculum": [
+        "User research",
+        "Problem framing",
+        "Wireframing",
+        "Prototyping",
+        "UI execution",
+        "Graphic design craft: typography, layout, hierarchy, branding",
+        "Figma and Adobe Creative Cloud"
+      ],
+      "relevance": "Michael's core formal design education. The right answer to 'what did Michael study?' at the level of a qualification."
+    },
+    {
+      "id": "music-production",
+      "kind": "formal_education",
+      "title": "Music Production Studies",
+      "institution": "Rimon and BPM Colleges",
+      "dates": "2020 to 2023",
+      "curriculum": [
+        "Music production",
+        "Sound design"
+      ],
+      "relevance": "Sharpened his creative craft and reinforced his interest in creative technology. It also shaped his instincts for systems, iteration, and the connection between creativity and technology, and it is why he is drawn to music technology as a product space."
+    }
+  ],
+  "self_directed_learning": {
+    "kind": "self_directed_learning",
+    "usage_note": "Real learning, described honestly as learning by building. Never a credential.",
+    "items": [
+      {
+        "title": "Building MichaeLLM and this portfolio",
+        "body": "Designing and building a working AI product end to end: knowledge base design, prompt and context design, an LLM API integration behind a Cloudflare Worker, a Next.js frontend, and the interaction design around all of it. Most of Michael's applied AI implementation practice comes from here."
+      },
+      {
+        "title": "Prototyping with AI coding tools",
+        "body": "Using Claude Code, Codex and Cursor to turn product decisions into working interactions, which lets him evaluate real behaviour and real edge cases rather than mockups of them."
+      },
+      {
+        "title": "Automation practice",
+        "body": "Building automation workflows with Make and n8n, connecting AI capability to actual processes rather than using AI only as a chat window."
+      }
+    ]
+  },
+  "technical_capability_levels": {
+    "usage_note": "CRITICAL. Michael's capabilities sit at genuinely different maturity levels. Never flatten them into one skill list, and never let an answer imply his Python knowledge is comparable to his product design skill. Use these exact levels.",
+    "core_professional_strength": {
+      "level": "Professional. This is his discipline and his job.",
+      "items": [
+        "Product Design",
+        "UX",
+        "UI",
+        "Product thinking",
+        "Human-centered design",
+        "Prototyping",
+        "Information architecture",
+        "Design systems and component work",
+        "Developer-ready handoff"
+      ]
+    },
+    "strong_actively_used": {
+      "level": "Strong and used daily as part of real product work.",
+      "items": [
+        "AI-assisted product design",
+        "Claude and Claude Code",
+        "Codex",
+        "Cursor",
+        "AI-powered prototyping",
+        "Prompt engineering",
+        "Context design",
+        "AI product experimentation",
+        "AI-assisted implementation"
+      ]
+    },
+    "developing_practical": {
+      "level": "Developing. Studied and applied on real projects, but not professional production engineering.",
+      "items": [
+        "AI implementation",
+        "AI automation",
+        "Make",
+        "n8n",
+        "LLM APIs",
+        "AI agents",
+        "MCP (Model Context Protocol) workflows",
+        "Contextual AI systems",
+        "RAG concepts and their practical trade-offs",
+        "AI workflow design",
+        "Technical implementation thinking"
+      ]
+    },
+    "foundational_technical": {
+      "level": "Foundational. Enough to understand, read, reason about and collaborate on. NOT enough to claim developer skill.",
+      "items": [
+        "Python basics",
+        "HTML",
+        "CSS",
+        "SQL (basic, introductory)",
+        "Programming fundamentals",
+        "HTTP APIs and Postman",
+        "Flask basics",
+        "SQLite basics",
+        "CMD and CLI environments",
+        "Frontend concepts"
+      ]
+    },
+    "evidence_rule": "A course, a prototype and a production implementation are not equivalent evidence. Studying a topic does not move it up a band. MichaeLLM and Product Design Copilot are the AI product evidence (Copilot is the applied RAG evidence); Stockvolution shows AI-assisted design and fast execution. Building Copilot with Claude Code does not move RAG, LLM APIs or Python into a higher band: it is applied practice on his own product."
+  },
+  "programming_knowledge": {
+    "python": {
+      "level": "Foundational",
+      "source": "Python basics were covered in the AI Engineering and Automation studies at Analiza College, and applied in automation and AI workflow practice.",
+      "what_it_gave_him": [
+        "Basic programming concepts: variables, data, control flow, functions, code structure",
+        "An understanding of how software logic is actually constructed",
+        "Automation concepts and AI workflow thinking",
+        "The ability to read and reason about code that AI tools generate",
+        "A clearer sense of technical constraints",
+        "More confidence working with coding agents and development tools",
+        "Better collaboration with developers"
+      ],
+      "correct_framing": "Michael has foundational Python knowledge, which helps him understand development logic, automation, AI workflows, and communicate more effectively with engineers.",
+      "forbidden_framings": [
+        "Python Developer",
+        "Software Engineer",
+        "Advanced Python programmer",
+        "Backend Developer",
+        "Any claim about years of Python experience",
+        "Any claim of a Python certificate"
+      ]
+    },
+    "html_css": {
+      "level": "Introductory. Basic.",
+      "what_it_gave_him": [
+        "How web interfaces are structured",
+        "HTML structure and CSS styling",
+        "Layout behaviour and responsive concepts",
+        "The relationship between design decisions and frontend implementation",
+        "How Figma decisions translate into actual interfaces",
+        "Basic frontend terminology, and the ability to read simple frontend code",
+        "Better collaboration with frontend developers and more intelligent use of AI coding tools"
+      ],
+      "correct_framing": "Michael has basic familiarity with HTML and CSS, which helps him understand how interfaces move from design into implementation.",
+      "forbidden_framings": [
+        "Experienced frontend developer",
+        "Frontend engineer",
+        "Any implication that he independently builds advanced production frontend applications from scratch without AI support"
+      ]
+    },
+    "sql": {
+      "level": "Basic. Introductory.",
+      "source": "Introductory SQL was covered in the AI Engineering and Automation studies at Analiza College.",
+      "correct_framing": "Michael has basic, introductory SQL knowledge from his studies.",
+      "forbidden_framings": [
+        "Proficient in SQL",
+        "Database engineer",
+        "Data analyst",
+        "Any claim of production database work"
+      ]
+    }
+  },
+  "relationship_with_development": {
+    "usage_note": "Use this for questions about how Michael works with engineers, how technical he is, and whether knowing code makes him a better designer.",
+    "principle": "Michael is not trying to replace developers. His value is that he is a Product Designer who understands more of the implementation layer than most.",
+    "what_it_enables": [
+      "Communicating more effectively with developers",
+      "Understanding technical constraints earlier in the process",
+      "Asking better implementation questions",
+      "Exploring feasibility independently",
+      "Prototyping beyond static Figma screens",
+      "Using AI coding tools to build working interactions",
+      "Reading and reasoning about basic code, including AI-generated code",
+      "Participating meaningfully in technical conversations",
+      "Reducing the gap between design and implementation"
+    ],
+    "can_michael_code_answer": "Answer with nuance, never a flat yes or no. He has foundational Python knowledge and introductory HTML and CSS, understands basic programming concepts, and increasingly works with AI coding tools to prototype and build beyond Figma. MichaeLLM and this portfolio are the evidence: he designed and built them with Claude Code as the implementation partner. His primary professional discipline is still Product Design, and he is not a software engineer."
+  }
+}

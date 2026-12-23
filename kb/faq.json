@@ -1,0 +1,1228 @@
+{
+  "kb_version": "2.0.0",
+  "faq": [
+    {
+      "id": "what-is-michael-focused-on-now",
+      "question": "What is Michael currently focused on?",
+      "answer": "Michael is looking for his next role, with Product Design as the anchor and AI implementation as a real adjacent direction. Alongside that he is designing and building MichaeLLM, Product Design Copilot and the rest of this portfolio as real products, studying AI implementation and automation, and using AI daily in his design workflow.",
+      "category": "relevant",
+      "tags": [
+        "current-focus",
+        "priorities",
+        "availability",
+        "present-tense"
+      ],
+      "source_pointers": [
+        "about.current_focus"
+      ]
+    },
+    {
+      "id": "what-kind-of-designer-is-michael",
+      "question": "What kind of designer is Michael?",
+      "answer": "Michael is a Product Designer and AI Builder. His core discipline is product design: UX, UI, product thinking, and prototyping, with a focus on turning complex requirements into clear, usable experiences. What sets his practice apart is how far he carries an idea. He uses AI tooling to move decisions into working software rather than stopping at static screens. Product design stays the anchor; AI is how he works.",
+      "category": "relevant",
+      "source_pointers": [
+        "about.profile.bio_short",
+        "cv.about",
+        "linkedin_summary"
+      ]
+    },
+    {
+      "id": "which-project-best-b2b",
+      "question": "Which project is most relevant for B2B or complex systems work?",
+      "answer": "InnoPark, an academic project, is usually the strongest fit for B2B and complex system discussions. It focuses on multi-role operations, real-time coordination, and role-based UX across Park Managers, Shift Managers, and Ride Operators. Stockvolution, a hackathon project, can also be relevant when the focus is a technical platform workflow.",
+      "category": "relevant",
+      "source_pointers": [
+        "projects.innopark",
+        "projects.stockvolution"
+      ]
+    },
+    {
+      "id": "which-project-best-b2c",
+      "question": "Which project is most relevant for B2C or mobile product design?",
+      "answer": "Tripair is the strongest fit for B2C and mobile-focused discussion. It is an academic mobile app concept centered on user-facing social discovery and includes audience definition, research insights, adaptive flows, and UI decisions built from a travel context.",
+      "category": "relevant",
+      "source_pointers": [
+        "projects.tripair"
+      ]
+    },
+    {
+      "id": "which-project-best-ai-tooling",
+      "question": "Which project shows Michael's AI-assisted design workflow?",
+      "answer": "[Stockvolution](https://michaelsheinberg.com/stockvolution) is the example of AI inside a conventional design process. In that hackathon project, Michael used Loveable to generate an initial coded UI foundation from a detailed product and UX prompt, then audited it, refined the UX in Figma and delivered developer-ready screens. That is different from MichaeLLM and Product Design Copilot, where the AI is the product he designed and built.",
+      "category": "relevant",
+      "source_pointers": [
+        "projects.stockvolution.proof_points",
+        "projects.stockvolution.sections.stockvolution.aiworkflow",
+        "michaellm.as_a_portfolio_project",
+        "projects.copilot"
+      ]
+    },
+    {
+      "id": "did-michael-work-with-developers",
+      "question": "Did Michael work closely with developers?",
+      "answer": "Yes. At Yuvital he provided developer-ready handoff with interaction notes, supported implementation through build reviews and clarifications, and helped close gaps during implementation. In Stockvolution he reviewed the implementation with the developers directly.",
+      "category": "relevant",
+      "source_pointers": [
+        "experience.yuvital.responsibilities"
+      ]
+    },
+    {
+      "id": "what-does-yuvital-do",
+      "question": "What does Yuvital do? What kind of company is it?",
+      "answer": "Yuvital is a B2B2C wellness product startup with a small, fast-moving product team. Its model is building white-label mobile app experiences for consumer clients: the same core product adapted to different brands. Michael worked there as a Product Designer from 2025 to 2026, engaged as an external contractor and working as part of the product team.",
+      "category": "relevant",
+      "source_pointers": [
+        "experience.yuvital.product_context"
+      ]
+    },
+    {
+      "id": "what-did-michael-do-at-yuvital",
+      "question": "What did Michael do at Yuvital?",
+      "answer": "Michael worked as a Product Designer at Yuvital from 2025 to 2026, about a year, engaged as an external contractor inside a small product team. He owned features and flows end to end, designed user journeys and information architecture through to high-precision UI, extended the design system, designed animations and micro-interactions for the mobile apps, adapted components across client brands, and produced developer-ready handoff with build reviews.",
+      "category": "relevant",
+      "source_pointers": [
+        "experience.yuvital"
+      ]
+    },
+    {
+      "id": "why-no-yuvital-case-study",
+      "question": "Why is there no Yuvital case study in the portfolio?",
+      "answer": "Yuvital work is under NDA, so Michael cannot share project screens, internal materials, or identifiable client assets. He can still discuss his responsibilities, design approach, and the type of product challenges he handled at a high level.",
+      "category": "relevant",
+      "source_pointers": [
+        "experience.yuvital.case_study_policy"
+      ]
+    },
+    {
+      "id": "does-michael-have-yuvital-recommendation",
+      "question": "Does Michael have a recommendation from Yuvital?",
+      "answer": "Yes. There is a [recommendation letter](evidence:yuvital-recommendation) from a former manager, CEO of Yuvital. For more references, open the Recommendations section on [LinkedIn](https://www.linkedin.com/in/michael-sheinberg-uxui-designer/).",
+      "category": "relevant",
+      "source_pointers": [
+        "experience.yuvital.recommendations"
+      ]
+    },
+    {
+      "id": "where-can-i-see-more-recommendations",
+      "question": "Where can I see more recommendations about Michael?",
+      "answer": "Start with the [recommendation letter](evidence:yuvital-recommendation) from Yuvital's CEO. For more, open the Recommendations section on [LinkedIn](https://www.linkedin.com/in/michael-sheinberg-uxui-designer/).",
+      "category": "relevant",
+      "source_pointers": [
+        "experience.yuvital.recommendations",
+        "about.contact.linkedin_url"
+      ]
+    },
+    {
+      "id": "does-michael-have-accessibility-experience",
+      "question": "Does Michael have experience with accessibility or inclusive design?",
+      "answer": "He has teaching experience rather than research or certification. As a multimedia teacher at Onn School he built adaptive creative technology experiences for students with cerebral palsy and complex disabilities, and it strengthened his accessibility thinking and his ability to design around real constraints. It is not formal accessibility research or clinical expertise.",
+      "category": "relevant",
+      "source_pointers": [
+        "experience.onn_school"
+      ]
+    },
+    {
+      "id": "what-is-michaels-availability",
+      "question": "What is Michael's availability?",
+      "answer": "Availability can change, so Michael prefers to coordinate it directly. Please reach out on LinkedIn, email, or phone and he will get back to you.",
+      "category": "semi",
+      "source_pointers": [
+        "about.contact.availability_message",
+        "about.contact"
+      ]
+    },
+    {
+      "id": "how-can-i-contact-michael",
+      "question": "How can I contact Michael?",
+      "answer": "You can contact Michael via LinkedIn, email, or phone. All channels work well, use whichever is most convenient for you.",
+      "category": "relevant",
+      "source_pointers": [
+        "about.contact"
+      ]
+    },
+    {
+      "id": "does-michael-have-military-background",
+      "question": "Does Michael have military leadership experience?",
+      "answer": "Yes, at a high level. Michael served as a squad commander in a combat unit and later in the reserves. He describes this experience as a strong influence on his teamwork, discipline, and execution in complex, time-sensitive situations.",
+      "category": "semi",
+      "source_pointers": [
+        "experience.public_profile_notes.military_service_high_level",
+        "cv.military_service"
+      ]
+    },
+    {
+      "id": "would-michael-fit-fitness-wellness-product-team",
+      "question": "Would Michael be a good fit for a fitness or wellness product team?",
+      "answer": "Plausibly, with relevant professional background. At Yuvital, Michael designed for a B2B2C wellness startup: white-label mobile apps, end-to-end feature design, user journeys, and high-fidelity UI in a lean team. Separately, as personal context, he coaches CrossFit and plays basketball. Screens are under NDA.",
+      "category": "relevant",
+      "source_pointers": [
+        "experience.yuvital",
+        "about.personal_interests.fitness_and_sports"
+      ]
+    },
+    {
+      "id": "does-michael-have-wellness-mobile-app-experience",
+      "question": "Does Michael have experience designing wellness or mobile app products?",
+      "answer": "Yes. At Yuvital, Michael worked as a Product Designer for a B2B2C wellness startup building white-label mobile apps for multiple consumer clients. He owned UX and UI for features and flows, including user journeys, information architecture and high-precision UI, and adapted designs across client brands. This is professional experience, under NDA, so screens cannot be shared.",
+      "category": "relevant",
+      "source_pointers": [
+        "experience.yuvital",
+        "experience.yuvital.product_context"
+      ]
+    },
+    {
+      "id": "why-mostly-academic-and-hackathon-projects",
+      "question": "Why does the portfolio include academic and hackathon projects?",
+      "answer": "Because his professional work at Yuvital is under NDA, so it is described rather than shown. What he can show in full is two live AI products of his own, [MichaeLLM](https://michaelsheinberg.com/michaellm) and [Product Design Copilot](https://michaelsheinberg.com/copilot), plus the academic projects Tripair and InnoPark and the hackathon project Stockvolution. Together they demonstrate research, UX thinking, UI craft, system design, product decision making and AI-native building.",
+      "category": "relevant",
+      "source_pointers": [
+        "experience.yuvital.case_study_policy",
+        "projects.tripair",
+        "projects.stockvolution",
+        "projects.innopark",
+        "projects.copilot",
+        "michaellm.as_a_portfolio_project"
+      ]
+    },
+    {
+      "id": "what-kinds-of-products-michael-worked-on",
+      "question": "What kinds of products has Michael worked on? What domains and experiences has he covered?",
+      "answer": "Professionally, Michael designed white-label wellness mobile apps at Yuvital, as a Product Designer in a small startup team. In his portfolio, [MichaeLLM](https://michaelsheinberg.com/michaellm) and [Product Design Copilot](https://michaelsheinberg.com/copilot) are live AI products he designed and built; [Tripair](https://michaelsheinberg.com/tripair), a travel-social app, and [InnoPark](https://michaelsheinberg.com/innopark), an amusement park operations system, are academic projects; and [Stockvolution](https://michaelsheinberg.com/stockvolution) is a hackathon trading-platform redesign.\n\nSo: consumer mobile UX professionally, two live AI products, and concept work across B2B operations and fintech.",
+      "category": "relevant",
+      "source_pointers": [
+        "experience.yuvital",
+        "michaellm.as_a_portfolio_project",
+        "projects.copilot",
+        "projects.tripair",
+        "projects.innopark",
+        "projects.stockvolution"
+      ]
+    },
+    {
+      "id": "how-was-portfolio-built",
+      "question": "How did Michael make the portfolio?",
+      "answer": "The portfolio is a custom site Michael designed and built with Next.js and React, using Claude Code as his implementation partner. MichaeLLM, the assistant you are talking to, is built into it: a Cloudflare Worker holds the knowledge base and the answering pipeline, the OpenAI API generates the answers, and the Next.js frontend proxies the Worker so the browser never sees it. Building it involved product thinking, routing logic, knowledge base design, prompt and context design, interaction design, and implementation. Michael treated the portfolio as an interactive product experience rather than a static showcase.",
+      "category": "relevant",
+      "tags": [
+        "portfolio-build",
+        "implementation",
+        "tools",
+        "workflow",
+        "chatbot",
+        "tech-stack"
+      ],
+      "source_pointers": [
+        "about.portfolio_build"
+      ]
+    },
+    {
+      "id": "hiring-risk-bad-side",
+      "question": "What is the risk in hiring Michael? What is his bad side? Why might someone hesitate?",
+      "answer": "Michael's main hiring risk is his limited professional track record: approximately one year as a Product Designer. Compared with more senior designers his formal work history is narrower, even though the portfolio shows product thinking, initiative, and execution ability. His career stage is the honest limitation to name here.",
+      "category": "relevant",
+      "tags": [
+        "hiring-risk",
+        "weakness",
+        "bad-side",
+        "honest-framing",
+        "employment-track-record"
+      ],
+      "source_pointers": [
+        "experience.yuvital",
+        "about.profile",
+        "faq.michaels-strengths-and-weaknesses"
+      ]
+    },
+    {
+      "id": "michaels-strengths-and-weaknesses",
+      "question": "What are Michael's strengths and weaknesses?",
+      "answer": "Michael's strongest side is turning ambiguous product problems into clear, well-structured user experiences, combining product thinking with UX/UI execution. His weaker side is that his professional track record is short, approximately one year as a Product Designer, so his formal work history is narrower than that of more senior designers.",
+      "category": "relevant",
+      "tags": [
+        "strengths",
+        "weaknesses",
+        "hiring-fit",
+        "self-assessment",
+        "honest-framing"
+      ],
+      "source_pointers": [
+        "experience.yuvital",
+        "about.profile",
+        "projects.innopark",
+        "projects.tripair",
+        "projects.stockvolution"
+      ]
+    },
+    {
+      "id": "why-hire-michael",
+      "question": "Why should we hire Michael?",
+      "answer": "Michael combines product thinking, UX/UI craft and hands-on AI-assisted implementation. At Yuvital, a small B2B2C wellness startup, he designed features end to end through to developer handoff. He designed and built two live AI products, MichaeLLM and Product Design Copilot, which show how far he can carry an idea with AI tools. His limit is a short track record, approximately one year as a Product Designer.",
+      "category": "relevant",
+      "tags": [
+        "hiring-fit",
+        "candidate-value",
+        "strengths",
+        "differentiators"
+      ],
+      "source_pointers": [
+        "experience.yuvital",
+        "experience.onn_school",
+        "about.profile",
+        "projects.copilot"
+      ]
+    },
+    {
+      "id": "what-makes-michael-different",
+      "question": "What makes Michael different from other designers?",
+      "answer": "He works across the product design range, from problem framing through information architecture to UI and handoff. He works with AI daily and built two live AI products, MichaeLLM and Product Design Copilot, rather than only describing an interest in AI. He understands enough of the implementation layer to spot constraints early and prototype real behaviour. And he taught creative technology to students with complex disabilities, which shaped how he thinks about accessibility.",
+      "category": "relevant",
+      "tags": [
+        "hiring-fit",
+        "differentiators",
+        "strengths"
+      ],
+      "source_pointers": [
+        "experience.yuvital",
+        "experience.onn_school",
+        "about.profile",
+        "projects.innopark",
+        "projects.tripair",
+        "projects.stockvolution",
+        "projects.copilot"
+      ]
+    },
+    {
+      "id": "what-is-this-chatbot",
+      "question": "What can you tell me about this chatbot?",
+      "answer": "This is MichaeLLM, an AI layer Michael designed and built into his portfolio. It has four capabilities: Ask answers open questions about Michael and his work, Guide recommends a case study through a short brief, Listen reads the story aloud, and Walkthrough presents a page with narration while the page follows along. Only Ask writes its words with a language model. It runs on a Cloudflare Worker with the OpenAI API, inside a Next.js portfolio, and it was built with Claude Code.",
+      "category": "relevant",
+      "tags": [
+        "chatbot",
+        "portfolio-build",
+        "guide",
+        "ask",
+        "meta"
+      ],
+      "source_pointers": [
+        "about.portfolio_build"
+      ]
+    },
+    {
+      "id": "what-is-guide-mode",
+      "question": "What is the Guide flow?",
+      "answer": "Guide is for visitors who do not know where to start. It asks what you would like to explore (Product Design, AI & Building, Both, or Help me decide), who you are, and what you want to evaluate first, then picks a primary project and, only when another is genuinely relevant, a runner-up, with the reasoning stated and up to two sections to start with. A Product Design interest is answered from Tripair, Stockvolution and InnoPark; the other paths consider every published project, MichaeLLM and Product Design Copilot included. The matching is deterministic scoring, not a language model.",
+      "category": "relevant",
+      "tags": [
+        "guide",
+        "portfolio-build",
+        "meta"
+      ],
+      "source_pointers": [
+        "michaellm.the_four_verbs.guide",
+        "about.portfolio_build"
+      ]
+    },
+    {
+      "id": "how-chatbot-enhances-portfolio",
+      "question": "How does the chatbot enhance the portfolio experience?",
+      "answer": "Good case studies need depth, but each portfolio gets minutes of attention. MichaeLLM does not make the portfolio shorter; it makes the route to relevant information shorter. Guide points you at the evidence that matters for your role, Ask answers directly and can link into the exact section, and Listen and Walkthrough present a case study to you. The portfolio still reads top to bottom as a normal portfolio. Nothing requires the assistant.",
+      "category": "relevant",
+      "tags": [
+        "chatbot",
+        "portfolio-build",
+        "meta",
+        "guide"
+      ],
+      "source_pointers": [
+        "about.portfolio_build"
+      ]
+    },
+    {
+      "id": "is-chatbot-connected-to-full-portfolio",
+      "question": "Are you connected to the whole portfolio?",
+      "answer": "Yes, through a curated knowledge base rather than a search of the site. It covers the five published case studies (MichaeLLM, Product Design Copilot, Tripair, Stockvolution and InnoPark), Michael's professional experience at Yuvital, his education and technical learning, his AI practice, and his background and hiring context. It also knows which page you are on and, on the case studies, which section you are reading, and it can link directly into specific sections.",
+      "category": "relevant",
+      "tags": [
+        "chatbot",
+        "meta",
+        "portfolio-build"
+      ],
+      "source_pointers": [
+        "about.portfolio_build",
+        "about.profile"
+      ]
+    },
+    {
+      "id": "does-michael-have-ai-product-experience",
+      "question": "Does Michael have experience with AI products?",
+      "answer": "Yes, hands-on, as a designer rather than an AI engineer. [MichaeLLM](https://michaelsheinberg.com/michaellm) is an AI product Michael designed and built with Claude Code, from the knowledge base and the prompt and context design to an OpenAI API integration behind a Cloudflare Worker and the interaction model around it. [Product Design Copilot](https://michaelsheinberg.com/copilot) is a second: an AI review assistant for designers, a RAG system with a verified workflow, also built with Claude Code. In Stockvolution he used Loveable to generate a coded UI baseline, then audited it and refined the UX in Figma. He has no professional AI engineering employment.",
+      "category": "relevant",
+      "tags": [
+        "ai",
+        "ai-experience",
+        "hiring-fit",
+        "tools"
+      ],
+      "source_pointers": [
+        "michaellm.as_a_portfolio_project",
+        "projects.copilot",
+        "projects.stockvolution",
+        "about.ai_practice.honest_boundary"
+      ]
+    },
+    {
+      "id": "can-michael-code",
+      "question": "Can Michael code?",
+      "answer": "Not as a developer, but the honest answer has more in it than yes or no. Michael has foundational Python knowledge and introductory HTML and CSS, understands basic programming concepts, and works regularly with AI coding tools like Claude Code, Codex and Cursor. He can prototype and build working product experiences beyond Figma, which is how MichaeLLM and this portfolio exist. He can read and reason about code, including code AI generates. His primary professional discipline is Product Design, and he is not a software engineer.",
+      "category": "relevant",
+      "tags": [
+        "coding",
+        "implementation",
+        "technical",
+        "portfolio-build"
+      ],
+      "source_pointers": [
+        "about.portfolio_build",
+        "experience.yuvital"
+      ]
+    },
+    {
+      "id": "did-michael-build-portfolio-alone",
+      "question": "Did Michael build this portfolio alone?",
+      "answer": "Yes, as the sole designer, product owner and builder, using AI-assisted development throughout with Claude Code as his implementation partner. What made a solo build of this scope practical was a persistent context layer, so the AI understood the project's rules in every session. This is a product and design-led build with AI assistance, not a conventional software engineering achievement.",
+      "category": "relevant",
+      "tags": [
+        "portfolio-build",
+        "solo",
+        "implementation",
+        "chatbot"
+      ],
+      "source_pointers": [
+        "about.portfolio_build"
+      ]
+    },
+    {
+      "id": "why-care-about-this-portfolio",
+      "question": "Why should I care about this portfolio?",
+      "answer": "It is built to give you a fast, clear read on whether Michael fits your team. Guide routes you to a relevant case study and Ask answers directly. His work covers consumer mobile UX at Yuvital, the academic projects Tripair and InnoPark, the hackathon project Stockvolution, and two live AI products: MichaeLLM, which you are using, and Product Design Copilot, an assistant for designers. Both are direct evidence of how he carries a product idea into working software.",
+      "category": "relevant",
+      "tags": [
+        "hiring-fit",
+        "portfolio-build",
+        "value",
+        "meta"
+      ],
+      "source_pointers": [
+        "about.portfolio_build",
+        "about.profile",
+        "experience.yuvital",
+        "projects.tripair",
+        "projects.innopark",
+        "projects.stockvolution",
+        "projects.copilot"
+      ]
+    },
+    {
+      "id": "who-is-michael",
+      "question": "Who is Michael?",
+      "answer": "Michael Sheinberg is a Product Designer and AI Builder. He designs digital products with a people-first mindset, working across UX, UI, product thinking and prototyping to turn complex requirements into clear, usable experiences. His professional product design experience comes from Yuvital, a B2B2C wellness product company, where he worked in a small product team. He also uses AI as a daily part of his practice and builds working products with it, including MichaeLLM, the assistant on this portfolio.",
+      "category": "relevant",
+      "tags": [
+        "profile",
+        "bio",
+        "positioning"
+      ],
+      "source_pointers": [
+        "about.profile",
+        "about.positioning",
+        "experience.yuvital"
+      ]
+    },
+    {
+      "id": "what-is-ai-native-builder",
+      "question": "What is an AI Builder, and why does Michael call himself one?",
+      "answer": "For Michael it means a Product Designer whose practice extends into implementation (his CV and LinkedIn use the earlier name, AI-Native Builder). He designs the product, then uses AI tooling to carry those decisions into working software instead of stopping at static screens. Builder does not mean senior software engineer, full-stack expert, machine learning engineer or AI engineer. It means he can move an idea from concept toward a working product experience himself. MichaeLLM and Product Design Copilot are the evidence: he designed and built both, and MichaeLLM is running on this page right now.",
+      "category": "relevant",
+      "tags": [
+        "positioning",
+        "ai",
+        "differentiators"
+      ],
+      "source_pointers": [
+        "about.positioning",
+        "michaellm.as_a_portfolio_project",
+        "projects.copilot"
+      ]
+    },
+    {
+      "id": "does-michael-know-python",
+      "question": "Does Michael know Python? How well?",
+      "answer": "He has foundational Python knowledge, covered in his AI Engineering and Automation studies at Analiza College and applied in automation and AI workflow practice. It helps him understand development logic and AI workflows, read code that AI tools generate, and communicate better with engineers. He is not a Python developer.",
+      "category": "relevant",
+      "tags": [
+        "python",
+        "technical",
+        "education",
+        "skills"
+      ],
+      "source_pointers": [
+        "education.programming_knowledge.python",
+        "education.education"
+      ]
+    },
+    {
+      "id": "does-michael-know-html-css",
+      "question": "Does Michael know HTML and CSS?",
+      "answer": "At an introductory level. He understands how web interfaces are structured, how HTML and CSS produce layout and styling, and the basics of responsive behaviour. The value is that he understands how interfaces move from design into implementation: how Figma decisions translate into real interfaces, how to read simple frontend code, and how to work more precisely with frontend developers and AI coding tools. He is not an experienced frontend developer.",
+      "category": "relevant",
+      "tags": [
+        "html",
+        "css",
+        "frontend",
+        "technical",
+        "skills"
+      ],
+      "source_pointers": [
+        "education.programming_knowledge.html_css"
+      ]
+    },
+    {
+      "id": "how-technical-is-michael",
+      "question": "How technical is Michael?",
+      "answer": "Technical enough to be useful at the boundary, and honest about where that stops. He has foundational Python, basic HTML, CSS and SQL, works fluently with AI coding tools, has studied LLM fundamentals, prompt engineering, RAG, agents, MCP and APIs, and builds automation workflows with Make and n8n. He designed and built MichaeLLM and Product Design Copilot with AI assistance. That gives him earlier feasibility judgement and prototypes that run. It does not make him a software engineer.",
+      "category": "relevant",
+      "tags": [
+        "technical",
+        "skills",
+        "hiring-fit"
+      ],
+      "source_pointers": [
+        "education.technical_capability_levels",
+        "about.ai_practice"
+      ]
+    },
+    {
+      "id": "does-michael-have-a-ux-ui-qualification",
+      "question": "Does Michael have a UX/UI qualification?",
+      "answer": "Yes. He completed his [Product and Graphic Design studies at HackerU](evidence:hackeru-uxui-certificate) in 2024: a Graphic Design course with a specialization in UX/UI, 583 academic hours.",
+      "category": "relevant",
+      "tags": [
+        "education",
+        "qualification",
+        "certificate",
+        "ux-ui"
+      ],
+      "source_pointers": [
+        "education.education.product-graphic-design-diploma.certificate"
+      ]
+    },
+    {
+      "id": "did-michael-complete-his-ai-training",
+      "question": "Did Michael complete his AI training? Does he have a certificate?",
+      "answer": "Yes. He completed the [AI Solutions Development training at Analiza College](evidence:analiza-ai-certificate), 335 study hours from June 25 to September 10, 2026, and met all of its study requirements. It is training, not professional AI engineering experience.",
+      "category": "relevant",
+      "tags": [
+        "education",
+        "completion",
+        "certificate",
+        "ai-training"
+      ],
+      "source_pointers": [
+        "education.education.ai-engineering-automation.certificate"
+      ]
+    },
+    {
+      "id": "what-has-michael-recently-studied",
+      "question": "What has Michael studied recently? What did he learn about AI?",
+      "answer": "His most recent studies are the [AI Solutions Development training at Analiza College](evidence:analiza-ai-certificate), completed in 2026, which his CV describes as AI Engineering and Automation Studies. The curriculum covered AI-assisted development with Claude Code and Cursor, LLM fundamentals, prompt and context engineering, RAG, agents, MCP, Make and n8n, HTTP APIs and Postman, Python fundamentals, Flask and SQLite basics, and introductory SQL. It is training rather than professional AI engineering experience.",
+      "category": "relevant",
+      "tags": [
+        "education",
+        "courses",
+        "ai",
+        "learning"
+      ],
+      "source_pointers": [
+        "education.education"
+      ]
+    },
+    {
+      "id": "what-did-michael-study",
+      "question": "What did Michael study? What courses has he taken?",
+      "answer": "Four things, at different levels. His formal design education is his [Product and Graphic Design studies at HackerU](evidence:hackeru-uxui-certificate), completed in 2024. On top of that he took a Specialization in Complex Systems Design at HackerU College in 2024, focused on deep information architecture, multi-role experiences and scalable interaction patterns. In 2026 he completed [AI Solutions Development training at Analiza College](evidence:analiza-ai-certificate), which his CV describes as AI Engineering and Automation Studies. He also studied music production at Rimon and BPM Colleges between 2020 and 2023. The design diploma is the qualification; the other two are focused courses.",
+      "category": "relevant",
+      "tags": [
+        "education",
+        "courses",
+        "background"
+      ],
+      "source_pointers": [
+        "education.education",
+        "cv.education"
+      ]
+    },
+    {
+      "id": "does-michael-use-make-n8n",
+      "question": "Does Michael use Make or n8n?",
+      "answer": "Yes, both. He builds automation workflows with Make and n8n, connecting AI capability to actual processes rather than using AI only as a chat window. Both were part of his AI Engineering and Automation studies and he has applied them since. This is a developing practical capability, not a specialism he would claim as production automation engineering.",
+      "category": "relevant",
+      "tags": [
+        "automation",
+        "make",
+        "n8n",
+        "ai",
+        "tools"
+      ],
+      "source_pointers": [
+        "about.ai_practice",
+        "education.technical_capability_levels"
+      ]
+    },
+    {
+      "id": "does-michael-understand-rag",
+      "question": "Does Michael understand RAG?",
+      "answer": "Yes, and he has applied it. RAG was part of his AI Engineering and Automation studies, and [Product Design Copilot](https://michaelsheinberg.com/copilot) is a RAG system he designed and built with Claude Code: 82 curated UX documents embedded in Qdrant, two-query retrieval, and citations checked before a review is shown. MichaeLLM, by contrast, does not use RAG: its knowledge is a small curated base given to the model whole, with page and section context. This is applied work on his own products, not production RAG engineering at a company.",
+      "category": "relevant",
+      "tags": [
+        "rag",
+        "ai",
+        "technical",
+        "michaellm"
+      ],
+      "source_pointers": [
+        "education.education",
+        "projects.copilot.architecture",
+        "michaellm.as_a_portfolio_project"
+      ]
+    },
+    {
+      "id": "has-michael-worked-with-llm-apis",
+      "question": "Has Michael worked with LLM APIs?",
+      "answer": "Yes, on his own products. MichaeLLM runs on the OpenAI API through a Cloudflare Worker, with the knowledge base, the prompt and context design and the answering pipeline behind it. Product Design Copilot uses OpenAI models for its reviews, embeddings and verification, with strict structured outputs, in a Python and Flask backend. He designed both and built them with Claude Code. LLM fundamentals and APIs were also part of his AI Engineering and Automation studies. This is applied work, not professional AI engineering employment.",
+      "category": "relevant",
+      "tags": [
+        "llm",
+        "api",
+        "ai",
+        "technical",
+        "michaellm"
+      ],
+      "source_pointers": [
+        "michaellm.as_a_portfolio_project",
+        "projects.copilot.architecture",
+        "about.portfolio_build"
+      ]
+    },
+    {
+      "id": "how-does-michael-use-ai",
+      "question": "How does Michael use AI, and how does it affect his design workflow?",
+      "answer": "In three ways. In the design work: AI-assisted research, ideation, UX exploration and content iteration, so he reaches a working understanding faster and pressure-tests structures before committing. In implementation: Claude Code, Codex and Cursor to carry decisions into working software, plus automation with Make and n8n. And as product material: designing experiences where AI is part of the product itself. The biggest change is that he now evaluates real behaviour, real states and real edge cases rather than mockups of them.",
+      "category": "relevant",
+      "tags": [
+        "ai",
+        "workflow",
+        "process",
+        "tools"
+      ],
+      "source_pointers": [
+        "about.ai_practice"
+      ]
+    },
+    {
+      "id": "how-does-michael-work-with-developers",
+      "question": "How does Michael work with developers?",
+      "answer": "He is not trying to replace them. His value is that he understands more of the implementation layer than most designers, so constraints surface earlier and conversations are more precise. At Yuvital he produced developer-ready handoff with interaction notes and design intent rather than only static screens, and supported implementation through build reviews and clarifications. Foundational Python and basic HTML and CSS mean he can read code, ask better implementation questions, and explore feasibility himself before asking.",
+      "category": "relevant",
+      "tags": [
+        "collaboration",
+        "handoff",
+        "developers",
+        "technical"
+      ],
+      "source_pointers": [
+        "education.relationship_with_development",
+        "experience.yuvital"
+      ]
+    },
+    {
+      "id": "does-code-knowledge-make-him-better-designer",
+      "question": "Does knowing code make Michael a better designer?",
+      "answer": "It makes him a more useful one at the seams. He can judge feasibility earlier, prototype beyond static Figma screens, understand what AI-generated code is actually doing, and participate meaningfully in technical conversations. It reduces the gap between what gets designed and what gets built. It does not replace design judgement, and his core strength remains product design.",
+      "category": "relevant",
+      "tags": [
+        "technical",
+        "hiring-fit",
+        "collaboration"
+      ],
+      "source_pointers": [
+        "education.relationship_with_development",
+        "about.positioning"
+      ]
+    },
+    {
+      "id": "what-role-is-michael-looking-for",
+      "question": "What kind of role is Michael looking for, and what team would suit him?",
+      "answer": "Product Design is the anchor: Junior Product Designer, Product Designer or UX/UI Designer roles. He is also open to AI Implementation, AI Operations, AI Workflow and Automation, and AI Builder roles, and to technical-product or implementation-oriented work, where MichaeLLM and his studies are the evidence. Small to mid-sized teams that move quickly suit him. Software engineering roles do not. For current availability, ask Michael directly.",
+      "category": "relevant",
+      "tags": [
+        "career",
+        "hiring-fit",
+        "availability"
+      ],
+      "source_pointers": [
+        "about.current_focus.career_direction"
+      ]
+    },
+    {
+      "id": "has-michael-worked-on-complex-systems",
+      "question": "Has Michael worked on complex systems? How experienced is he?",
+      "answer": "He has real familiarity, studied formally and demonstrated in project work. He took a Specialization in Complex Systems Design at HackerU College. InnoPark, an academic project, is the strongest evidence: a role-based operations system for three roles on one shared information architecture. Stockvolution, a hackathon project, is a secondary anchor. He does not have professional enterprise systems employment, and this is a growing specialization rather than a long track record.",
+      "category": "relevant",
+      "tags": [
+        "complex-systems",
+        "hiring-fit",
+        "innopark",
+        "education"
+      ],
+      "source_pointers": [
+        "experience.professional_experience_framing.complex_systems",
+        "projects.innopark"
+      ]
+    },
+    {
+      "id": "what-is-michaellm",
+      "question": "What is MichaeLLM?",
+      "answer": "MichaeLLM is the AI layer Michael designed and built into this portfolio. Its job is to shorten the route to what matters. It has four capabilities: Ask answers open questions, Guide recommends a case study through a short brief, Listen reads the story aloud, and Walkthrough presents a page with narration while the page follows along. It is a real, live product, running on this page right now, and it has [a case study of its own](https://michaelsheinberg.com/michaellm).",
+      "category": "relevant",
+      "tags": [
+        "michaellm",
+        "meta",
+        "product"
+      ],
+      "source_pointers": [
+        "michaellm.identity",
+        "michaellm.the_four_verbs",
+        "michaellm.as_a_portfolio_project"
+      ]
+    },
+    {
+      "id": "why-did-michael-build-michaellm",
+      "question": "Why did Michael build MichaeLLM?",
+      "answer": "Recruiters and hiring managers scan many candidates, and each portfolio gets minutes. Good case studies need depth, and the two pull against each other. Worse, the right evidence differs for every visitor: a recruiter wants background and proof, a design manager wants process, a founder wants speed and judgement. His question was how to reduce the effort of evaluating him without reducing the depth of the portfolio. The principle he landed on: do not make the portfolio shorter, make the route to relevant information shorter.",
+      "category": "relevant",
+      "tags": [
+        "michaellm",
+        "meta",
+        "product-thinking"
+      ],
+      "source_pointers": [
+        "michaellm.why_michael_built_it"
+      ]
+    },
+    {
+      "id": "difference-between-ask-and-guide",
+      "question": "What is the difference between Ask and Guide?",
+      "answer": "They solve the same problem from opposite starting points. Ask is for visitors who know what they want to know: open questions about Michael's role in each project, how he works, his background, his AI experience, answered with evidence and links into the right section. Guide is for visitors who do not know where to start: it takes a short brief on who you are and what you want to evaluate, then matches it to a project and the sections inside it worth seeing first, with the reasoning stated.",
+      "category": "relevant",
+      "tags": [
+        "michaellm",
+        "ask",
+        "guide",
+        "meta"
+      ],
+      "source_pointers": [
+        "michaellm.the_four_verbs"
+      ]
+    },
+    {
+      "id": "what-is-walkthrough-and-listen",
+      "question": "What is Walkthrough? What is Listen?",
+      "answer": "Listen reads an authored script aloud over pre-generated audio, for the case studies, About and the CV, and you keep the page. Walkthrough is the same session with the page following along: it scrolls to the subject, focuses one element at a time, sets tabs and screen sequences, and plays demo recordings. Scrolling inside the narrated section keeps it playing. It pauses behind Resume when you move to another section and the narrated element is out of frame, or when you operate something it is driving.",
+      "category": "relevant",
+      "tags": [
+        "michaellm",
+        "walkthrough",
+        "listen",
+        "meta"
+      ],
+      "source_pointers": [
+        "michaellm.the_four_verbs"
+      ]
+    },
+    {
+      "id": "how-does-michaellm-know-my-section",
+      "question": "How does MichaeLLM know which section I am viewing?",
+      "answer": "The portfolio tracks which page you are on and, on the case studies, which section is in your reading area, and sends that with each question, so answers and suggested questions can prioritize what is in front of you. It still draws on the full knowledge base when your question is broader, so asking a career question from inside a case study works normally.",
+      "category": "relevant",
+      "tags": [
+        "michaellm",
+        "context",
+        "meta"
+      ],
+      "source_pointers": [
+        "michaellm.context_awareness"
+      ]
+    },
+    {
+      "id": "what-happens-when-guide-takes-me-into-a-project",
+      "question": "What happens when Guide takes me into a project?",
+      "answer": "Selecting a result expands it into a sheet in the destination project's light and the navigation happens underneath. A section result settles at that section; opening the case study lands at the top. MichaeLLM is then already open in Ask, aware of the project and section you are in, so you can ask about what is in front of you or something broader without the conversation starting over.",
+      "category": "relevant",
+      "tags": [
+        "michaellm",
+        "guide",
+        "navigation",
+        "meta"
+      ],
+      "source_pointers": [
+        "michaellm.context_awareness"
+      ]
+    },
+    {
+      "id": "what-does-michaellm-demonstrate",
+      "question": "What does MichaeLLM demonstrate about Michael?",
+      "answer": "That he can design an AI experience rather than add a generic chatbot, and then build it with AI-assisted development. It shows product thinking about LLM interfaces, contextual navigation as a design problem, knowledge base, prompt and context design, and frontend and backend integration across a Next.js portfolio, a Cloudflare Worker and the OpenAI API, implemented with Claude Code. His own summary of the lesson, in [More Than a Chatbot](https://michaelsheinberg.com/michaellm?section=michaellm.takeaways): AI is a capability, the flow is the product.",
+      "category": "relevant",
+      "tags": [
+        "michaellm",
+        "ai",
+        "hiring-fit",
+        "product-thinking"
+      ],
+      "source_pointers": [
+        "michaellm.as_a_portfolio_project"
+      ]
+    },
+    {
+      "id": "what-is-product-design-copilot",
+      "question": "What is Product Design Copilot? What problem does it solve?",
+      "answer": "An AI assistant that brings professional UX knowledge into everyday design decisions, which Michael designed and built. Finding UX guidance is easy; finding the right guidance for one specific screen and turning it into a recommendation takes time, and general-purpose assistants can be generic or hard to verify. A designer uploads a screenshot or asks a question and gets a structured review with cited sources, real product examples and a heuristic UX Score. Read the [Product Design Copilot](https://michaelsheinberg.com/copilot) case study, or try it at [copilot.michaelsheinberg.com](https://copilot.michaelsheinberg.com).",
+      "category": "relevant",
+      "tags": [
+        "copilot",
+        "project",
+        "ai-product"
+      ],
+      "source_pointers": [
+        "projects.copilot.product_story",
+        "projects.copilot.sections.copilot.problem"
+      ]
+    },
+    {
+      "id": "is-product-design-copilot-github-copilot",
+      "question": "Is Product Design Copilot related to GitHub Copilot or Microsoft Copilot?",
+      "answer": "No. [Product Design Copilot](https://michaelsheinberg.com/copilot) is Michael's own product, an AI review assistant for designers, and it has no connection to GitHub Copilot, Microsoft Copilot or any other company's Copilot. In this portfolio, \"Copilot\" always means his project.",
+      "category": "relevant",
+      "tags": [
+        "copilot",
+        "project",
+        "disambiguation"
+      ],
+      "source_pointers": [
+        "projects.copilot.name_note"
+      ]
+    },
+    {
+      "id": "copilot-who-built-what",
+      "question": "Did Michael write Product Design Copilot's code himself? What was his role, and what did Claude Code do?",
+      "answer": "Partly, and the architecture is his. Michael made the high-level decisions: which tools and technologies to use, the overall system architecture, the technical logic, the end-to-end workflow and how the parts work together, and what the product should do and how it should behave. He developed the project himself through its initial stages, then brought in Claude Code to continue the implementation and handle the detailed technical work, where it made many of the lower-level implementation decisions. So he did not hand-write every line, and Claude Code did not design it: the architecture, the product logic and the technical direction are Michael's. [How it was built](https://michaelsheinberg.com/copilot?section=copilot.development) is on the case study.",
+      "category": "relevant",
+      "tags": [
+        "copilot",
+        "project",
+        "ownership",
+        "claude-code"
+      ],
+      "source_pointers": [
+        "projects.copilot.team"
+      ]
+    },
+    {
+      "id": "copilot-hardest-part",
+      "question": "What was the hardest part of building Product Design Copilot?",
+      "answer": "For Michael, the biggest challenge was learning how to architect a product of this kind: which technologies to use, how the components communicate, how information flows through the system, and how to turn a product idea into an architecture that actually works. Coming from Product Design while expanding his technical skills, that was the real step. Along the way the project also had concrete engineering problems to solve, such as getting reviews through citation verification without endless regeneration. The [system](https://michaelsheinberg.com/copilot?section=copilot.system) section shows the architecture.",
+      "category": "relevant",
+      "tags": [
+        "copilot",
+        "project",
+        "challenge"
+      ],
+      "source_pointers": [
+        "projects.copilot.hardest_part",
+        "projects.copilot.hard_problems_documented"
+      ]
+    },
+    {
+      "id": "copilot-user-testing",
+      "question": "Has Product Design Copilot been tested with real users or other designers?",
+      "answer": "Not yet. Michael has not run external usability testing or collected structured feedback from other designers. The numbers on the case study are internal technical evaluations he ran during development, on small labelled test sets, such as reviews passing citation verification and retrieval finding the right sources. They show the system improving against its own benchmarks, not product-market fit, adoption or user satisfaction. The product is live, so you can try it at [copilot.michaelsheinberg.com](https://copilot.michaelsheinberg.com).",
+      "category": "relevant",
+      "tags": [
+        "copilot",
+        "project",
+        "validation"
+      ],
+      "source_pointers": [
+        "projects.copilot.validation_status",
+        "projects.copilot.evaluation"
+      ]
+    },
+    {
+      "id": "copilot-what-michael-learned",
+      "question": "What did Michael learn from building Product Design Copilot?",
+      "answer": "One of his biggest takeaways was that building a reliable AI product means designing the entire system around the model. How information is retrieved, how decisions are made, how answers are verified and how uncertainty is communicated are all product design decisions. The project expanded his understanding of Product Design into system architecture, AI behavior, information flow and trustworthy product experiences.",
+      "category": "relevant",
+      "tags": [
+        "copilot",
+        "project",
+        "learning"
+      ],
+      "source_pointers": [
+        "projects.copilot.lessons"
+      ]
+    },
+    {
+      "id": "which-project-demonstrates-ai",
+      "question": "Which project best demonstrates Michael's AI capability?",
+      "answer": "It depends on the kind of AI work. [MichaeLLM](https://michaelsheinberg.com/michaellm) shows designing an AI experience: the Ask and Guide flows, suggestions that follow the section on screen, answers that link to their evidence, Listen and Walkthrough. He built it with Claude Code on Next.js, a Cloudflare Worker and the OpenAI API. [Product Design Copilot](https://michaelsheinberg.com/copilot) shows applied RAG: a curated UX knowledge base in Qdrant, a LangGraph workflow that verifies its citations, and changes made against measurements. Stockvolution is different: there AI (Loveable) accelerated a conventional design process, it was not the product.",
+      "category": "relevant",
+      "tags": [
+        "ai",
+        "michaellm",
+        "stockvolution",
+        "routing"
+      ],
+      "source_pointers": [
+        "michaellm.as_a_portfolio_project",
+        "michaellm.the_four_verbs",
+        "projects.copilot",
+        "projects.stockvolution"
+      ]
+    },
+    {
+      "id": "why-did-yuvital-engagement-end",
+      "question": "Why did Michael's engagement at Yuvital end?",
+      "answer": "Yuvital carried out a major company-wide workforce reduction, reportedly about 80 to 90 percent of the company, and Michael was among those affected. It was a company-level business decision, not a reflection of his work. He has a written recommendation letter from Yuvital's CEO.",
+      "category": "relevant",
+      "tags": [
+        "yuvital",
+        "experience",
+        "background"
+      ],
+      "source_pointers": [
+        "experience.yuvital"
+      ]
+    },
+    {
+      "id": "how-much-experience-does-michael-have",
+      "question": "How much professional experience does Michael have?",
+      "answer": "Approximately one year of professional Product Designer experience, at Yuvital between 2025 and 2026. Before that he taught multimedia at Onn School, which is teaching experience rather than design employment. His portfolio projects are academic, hackathon or personal work, and they do not count as years of employment.",
+      "category": "relevant",
+      "tags": [
+        "experience",
+        "seniority"
+      ],
+      "source_pointers": [
+        "experience.professional_experience_framing",
+        "experience.yuvital.timeframe"
+      ]
+    },
+    {
+      "id": "is-michael-a-software-engineer",
+      "question": "Is Michael a software engineer or an AI engineer?",
+      "answer": "No. He is a Product Designer who builds with AI tools. He designed and built MichaeLLM, Product Design Copilot and this portfolio with Claude Code as his implementation partner, and he has foundational Python, HTML, CSS and SQL. He has not worked as a software engineer or on an AI engineering team, and he is not looking for those roles.",
+      "category": "relevant",
+      "tags": [
+        "positioning",
+        "technical"
+      ],
+      "source_pointers": [
+        "about.positioning.what_builder_does_not_mean",
+        "about.ai_practice.honest_boundary"
+      ]
+    },
+    {
+      "id": "could-michael-fit-ai-implementation-role",
+      "question": "Could Michael fit an AI implementation or AI operations role?",
+      "answer": "It is a real direction for him, adjacent to Product Design. The evidence is MichaeLLM and Product Design Copilot, which he designed and built with AI tools, his 2026 AI Engineering and Automation studies, and his practical work with Make, n8n and LLM APIs. That capability is developing and hands-on. He has no professional AI engineering employment, so a role built on design, workflow and applied AI suits him better than one needing deep engineering.",
+      "category": "relevant",
+      "tags": [
+        "career",
+        "hiring-fit",
+        "ai"
+      ],
+      "source_pointers": [
+        "about.current_focus.career_direction",
+        "education.technical_capability_levels.developing_practical",
+        "projects.copilot"
+      ]
+    },
+    {
+      "id": "can-michael-build-an-app-independently",
+      "question": "Can Michael build an application independently?",
+      "answer": "With AI coding tools, he can take a product from idea to a working experience, and MichaeLLM, Product Design Copilot and this portfolio are the evidence. That depends on AI assistance: his own coding knowledge is foundational, and he is not a software engineer. He has not independently engineered production systems without AI support.",
+      "category": "relevant",
+      "tags": [
+        "technical",
+        "implementation"
+      ],
+      "source_pointers": [
+        "education.relationship_with_development.can_michael_code_answer",
+        "about.positioning.what_builder_does_not_mean",
+        "projects.copilot.team"
+      ]
+    },
+    {
+      "id": "does-michael-know-sql",
+      "question": "Does Michael know SQL?",
+      "answer": "At a basic, introductory level, from his AI Engineering and Automation studies at Analiza College. He is not a database professional and does not claim production database work.",
+      "category": "relevant",
+      "tags": [
+        "sql",
+        "technical",
+        "skills"
+      ],
+      "source_pointers": [
+        "education.programming_knowledge.sql"
+      ]
+    },
+    {
+      "id": "has-michael-mentored-or-taught",
+      "question": "Has Michael taught or mentored anyone?",
+      "answer": "Yes. He taught multimedia at Onn School, a special education school, from 2024 to 2025. Since 2026 he has mentored children and teens, roughly ages 9 to 16, in technology, AI, financial literacy and entrepreneurial thinking at Startup Kid. This is educational and communication experience, not product design employment.",
+      "category": "relevant",
+      "tags": [
+        "teaching",
+        "mentoring"
+      ],
+      "source_pointers": [
+        "experience.onn_school",
+        "experience.startup_kid"
+      ]
+    },
+    {
+      "id": "has-michael-done-gamification",
+      "question": "Has Michael worked on gamification?",
+      "answer": "Yes, at Yuvital. He designed gamified user experiences, including groups, leaderboards and reward mechanics, with a focus on engagement and user motivation. The work is under NDA, so he cannot share screens or client detail.",
+      "category": "relevant",
+      "tags": [
+        "yuvital",
+        "gamification"
+      ],
+      "source_pointers": [
+        "experience.yuvital.responsibilities"
+      ]
+    },
+    {
+      "id": "which-michaellm-capabilities-use-ai",
+      "question": "Do all of MichaeLLM's capabilities use a language model? Does Guide use an LLM?",
+      "answer": "No. Only Ask writes its words with a language model. Guide uses deterministic scoring. Listen and Walkthrough play an authored script, with audio generated in advance by a text-to-speech model. Reading an Ask answer aloud uses text-to-speech on request.",
+      "category": "relevant",
+      "tags": [
+        "michaellm",
+        "guide",
+        "meta"
+      ],
+      "source_pointers": [
+        "michaellm.the_four_verbs.what_uses_a_model"
+      ]
+    },
+    {
+      "id": "does-michaellm-use-rag",
+      "question": "Does MichaeLLM use RAG or a vector database?",
+      "answer": "No. There is no retrieval, embeddings or vector database. Ask answers from a curated knowledge base placed in the prompt, plus the page and section you are reading.",
+      "category": "relevant",
+      "tags": [
+        "michaellm",
+        "rag",
+        "meta"
+      ],
+      "source_pointers": [
+        "michaellm.the_four_verbs.ask.what_it_can_access",
+        "about.portfolio_build.assistant.knowledge_approach"
+      ]
+    },
+    {
+      "id": "what-can-ask-access",
+      "question": "What can Ask access?",
+      "answer": "The curated knowledge base, the page and section you are reading, and the last three exchanges of the conversation. It does not browse the web or search the live site.",
+      "category": "relevant",
+      "tags": [
+        "michaellm",
+        "ask",
+        "meta"
+      ],
+      "source_pointers": [
+        "michaellm.the_four_verbs.ask.what_it_can_access"
+      ]
+    },
+    {
+      "id": "what-if-i-scroll-during-walkthrough",
+      "question": "What happens if I scroll during a Walkthrough?",
+      "answer": "Scrolling inside the narrated section keeps it playing, and the page may offer Continue from here. It pauses behind a Resume control only when you have moved to another section and the narrated element is out of frame. Listen is not affected by scrolling at all.",
+      "category": "relevant",
+      "tags": [
+        "michaellm",
+        "walkthrough",
+        "meta"
+      ],
+      "source_pointers": [
+        "michaellm.the_four_verbs.walkthrough.visitor_control"
+      ]
+    },
+    {
+      "id": "which-projects-are-in-the-portfolio",
+      "question": "Which projects are in Michael's portfolio? How many case studies are there?",
+      "answer": "Five published case studies, each with its own page: [MichaeLLM](https://michaelsheinberg.com/michaellm), the AI layer you are using right now; [Product Design Copilot](https://michaelsheinberg.com/copilot), a live AI assistant for designers; [Tripair](https://michaelsheinberg.com/tripair), a travel-social mobile app concept; [Stockvolution](https://michaelsheinberg.com/stockvolution), a no-code trading platform redesign from a hackathon; and [InnoPark](https://michaelsheinberg.com/innopark), an amusement park operations system. The first two are Built, the other three Designed. His professional work at Yuvital is under NDA, so it is described rather than shown.",
+      "category": "relevant",
+      "tags": [
+        "portfolio",
+        "projects",
+        "inventory",
+        "routing"
+      ],
+      "source_pointers": [
+        "about.portfolio",
+        "michaellm.as_a_portfolio_project",
+        "projects.copilot",
+        "experience.yuvital.case_study_policy"
+      ]
+    },
+    {
+      "id": "which-projects-are-live",
+      "question": "Which of Michael's projects are actually live? Which products were shipped?",
+      "answer": "Two, both of which Michael designed and built: [MichaeLLM](https://michaelsheinberg.com/michaellm), the AI layer running on this portfolio, and [Product Design Copilot](https://michaelsheinberg.com/copilot), an AI review assistant for designers at [copilot.michaelsheinberg.com](https://copilot.michaelsheinberg.com). The other three are published case studies, but their products were never launched: Tripair and InnoPark are academic projects with designed prototypes, and Stockvolution was a two-week hackathon redesign of an inherited product. His shipped professional work was at Yuvital, under NDA.",
+      "category": "relevant",
+      "tags": [
+        "portfolio",
+        "projects",
+        "status",
+        "live"
+      ],
+      "source_pointers": [
+        "about.portfolio.what_is_live",
+        "michaellm.identity.status",
+        "projects.copilot.status",
+        "projects.tripair.status",
+        "projects.innopark.status",
+        "projects.stockvolution.status"
+      ]
+    },
+    {
+      "id": "how-was-michaellm-built",
+      "question": "How did Michael build MichaeLLM? What is it made of?",
+      "answer": "Michael designed the product and used AI-assisted development, principally Claude Code, to implement it. The site is Next.js and React. A same-origin API route forwards each question to a Cloudflare Worker, which holds the curated knowledge base, the system prompt and the Ask pipeline, and calls the OpenAI API to write the answer. The knowledge base, the prompt and the context design (which page and section you are on) are his own authoring. He tested and iterated the implementation rather than hand-writing it; see [Building the Foundation](https://michaelsheinberg.com/michaellm?section=michaellm.foundation) for the context layer that made this workable.",
+      "category": "relevant",
+      "tags": [
+        "michaellm",
+        "portfolio-build",
+        "implementation",
+        "tech-stack",
+        "claude-code"
+      ],
+      "source_pointers": [
+        "michaellm.as_a_portfolio_project.how_it_was_built",
+        "about.portfolio_build.assistant"
+      ]
+    },
+    {
+      "id": "did-michael-use-claude-code",
+      "question": "Did Michael use Claude Code? Which AI coding tools did he use to build this?",
+      "answer": "Yes. Claude Code was the implementation partner for MichaeLLM and for this portfolio: Michael designed the product and directed the build, and Claude Code wrote the code with him, which he reviewed, tested and iterated. He also works with Codex and Cursor. He is a Product Designer who builds with AI tools, not a software engineer.",
+      "category": "relevant",
+      "tags": [
+        "claude-code",
+        "ai",
+        "tools",
+        "portfolio-build"
+      ],
+      "source_pointers": [
+        "about.portfolio_build.site_build_partner",
+        "about.ai_practice.tools",
+        "michaellm.as_a_portfolio_project.how_it_was_built"
+      ]
+    },
+    {
+      "id": "did-michael-write-the-code-himself",
+      "question": "Did Michael write the entire codebase himself, without assistance?",
+      "answer": "No. MichaeLLM, Product Design Copilot and this portfolio were built with AI-assisted development: Michael designed the product, set the rules and the context the tooling works from, and Claude Code wrote the code with him, which he reviewed, tested and iterated. His own coding knowledge is foundational (Python basics, introductory HTML, CSS and SQL). The product thinking, the knowledge base and the prompt and context design are his; the codebase was not hand-written. On Product Design Copilot he also made the architecture decisions and developed the first stages himself, then brought in Claude Code to continue the implementation.",
+      "category": "relevant",
+      "tags": [
+        "claude-code",
+        "implementation",
+        "honest-framing",
+        "portfolio-build"
+      ],
+      "source_pointers": [
+        "michaellm.as_a_portfolio_project.how_it_was_built",
+        "projects.copilot.team",
+        "education.relationship_with_development.can_michael_code_answer"
+      ]
+    },
+    {
+      "id": "michaellm-vs-stockvolution-ai",
+      "question": "What differentiates MichaeLLM from Stockvolution when it comes to AI?",
+      "answer": "In [MichaeLLM](https://michaelsheinberg.com/michaellm) the AI is the product: Michael designed an AI-supported experience (Ask, Guide, contextual suggestions, evidence links, Listen and Walkthrough) and built it, integrating the OpenAI API behind a Cloudflare Worker and a curated knowledge base. In [Stockvolution](https://michaelsheinberg.com/stockvolution) AI was part of the design workflow: Loveable generated a coded UI baseline in a two-week hackathon, which he audited and refined in Figma. One is designing and integrating an AI-driven experience; the other is AI accelerating conventional design work.",
+      "category": "relevant",
+      "tags": [
+        "ai",
+        "michaellm",
+        "stockvolution",
+        "comparison"
+      ],
+      "source_pointers": [
+        "michaellm.as_a_portfolio_project.what_it_demonstrates",
+        "projects.stockvolution.sections.stockvolution.aiworkflow"
+      ]
+    },
+    {
+      "id": "does-michael-have-commercial-ai-engineering-experience",
+      "question": "Does Michael have commercial or professional AI engineering experience?",
+      "answer": "No. He has not been employed as an AI engineer or on an AI engineering team. What he has is two live AI products of his own, [MichaeLLM](https://michaelsheinberg.com/michaellm) and [Product Design Copilot](https://michaelsheinberg.com/copilot), which he designed and built with AI-assisted development; AI used daily in his design practice; and completed AI Solutions Development training at Analiza College covering LLM fundamentals, prompt and context engineering, RAG, agents, MCP and automation with Make and n8n. That supports AI implementation and AI workflow roles adjacent to Product Design, not engineering roles.",
+      "category": "relevant",
+      "tags": [
+        "ai",
+        "hiring-fit",
+        "honest-framing",
+        "career"
+      ],
+      "source_pointers": [
+        "about.ai_practice.honest_boundary",
+        "about.current_focus.career_direction",
+        "education.education.ai-engineering-automation"
+      ]
+    },
+    {
+      "id": "where-is-michaellm-case-study",
+      "question": "Can I read the MichaeLLM case study? Where is it?",
+      "answer": "Yes: [MichaeLLM](https://michaelsheinberg.com/michaellm) is a published case study with its own page. It covers [the problem](https://michaelsheinberg.com/michaellm?section=michaellm.problem), [the product idea](https://michaelsheinberg.com/michaellm?section=michaellm.idea), the flows, how it was built, V1 and the feedback, V2, continuity across pages and the takeaways. You are also using the product itself right now.",
+      "category": "relevant",
+      "tags": [
+        "michaellm",
+        "case-study",
+        "navigation"
+      ],
+      "source_pointers": [
+        "michaellm.as_a_portfolio_project.case_study_sections"
+      ]
+    },
+    {
+      "id": "which-project-demonstrates-complex-systems",
+      "question": "Which project demonstrates complex systems? Does Michael have complex-systems experience?",
+      "answer": "[InnoPark](https://michaelsheinberg.com/innopark), an academic project: a role-based operations system for three roles (Park Manager, Shift Manager, Ride Operator) on one shared information architecture, see [Mapping the System's Spine](https://michaelsheinberg.com/innopark?section=innopark.flows). He also took a Specialization in Complex Systems Design at HackerU College. Stockvolution is a secondary anchor. This is a studied and demonstrated specialization, not years of commercial enterprise systems employment.",
+      "category": "relevant",
+      "tags": [
+        "complex-systems",
+        "innopark",
+        "hiring-fit"
+      ],
+      "source_pointers": [
+        "projects.innopark",
+        "experience.professional_experience_framing.complex_systems",
+        "education.education.complex-systems-specialization"
+      ]
+    }
+  ],
+  "last_updated": "2026-12-21"
+}

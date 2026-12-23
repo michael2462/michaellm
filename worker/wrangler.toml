@@ -1,0 +1,32 @@
+name                = "michael-portfolio-chat"
+main                = "src/index.ts"
+compatibility_date  = "2024-09-23"
+compatibility_flags = ["nodejs_compat"]
+
+# ─── Secrets (set via CLI, never store real values here) ──────────────────────
+# wrangler secret put OPENAI_API_KEY
+# wrangler secret put ALLOWED_ORIGINS   (e.g. "https://michaelsheinberg.com")
+# wrangler secret put OPENAI_MODEL      (optional, defaults to gpt-4o-mini)
+
+# ─── Routes (optional) ────────────────────────────────────────────────────────
+# By default the worker is accessed via its workers.dev URL:
+#   https://your-worker.workers.dev/api/chat
+#
+# Binding to a custom domain route is optional and requires the domain to be
+# proxied through Cloudflare (orange-cloud DNS). This may conflict with
+# Figma Sites custom domain setup — use the workers.dev URL unless you have
+# confirmed Cloudflare proxying works on your domain.
+#
+# [[routes]]
+# pattern  = "michaelsheinberg.com/api/chat"
+# zone_name = "michaelsheinberg.com"
+
+# ─── Rate limiting ────────────────────────────────────────────────────────────
+# Rate limiting is implemented in code (index.ts) using an in-memory Map:
+# 30 requests per 60 seconds per IP (CF-Connecting-IP).
+# This is best-effort (per-isolate) and sufficient for MVP traffic levels.
+# No paid Cloudflare plan features are required.
+
+# ─── Build ────────────────────────────────────────────────────────────────────
+[build]
+command = "tsc --noEmit"

@@ -1,0 +1,165 @@
+{
+  "kb_version": "2.0.0",
+  "last_updated": "2026-10-31",
+  "experience": [
+    {
+      "id": "yuvital",
+      "company": "Yuvital",
+      "company_url": "https://yuvital.com/",
+      "title": "Product Designer",
+      "employment_type": "External contractor",
+      "employment_type_note": "This was a real Product Designer role. Michael worked inside the product environment as part of a small product team, engaged on an external contract basis rather than as a salaried employee. Do NOT describe it as independent, project-based freelancing, and do NOT call him a 'Freelance Product Designer' at Yuvital: that wording understates the role. 'Product Designer at Yuvital, on a contract basis' is correct.",
+      "timeframe": {
+        "display": "2025 to 2026",
+        "start": "2025",
+        "end": "2026",
+        "duration_note": "Approximately one year. This is his professional Product Designer experience, so never describe it as several years. Exact start and end months are not recorded: give the year range."
+      },
+      "visibility": {
+        "nda": true,
+        "show_company_name": true,
+        "can_share_screens": false,
+        "can_share_internal_assets": false,
+        "can_share_client_names": false
+      },
+      "product_context": "A B2B2C wellness product startup with a small, fast-moving product team building white-label mobile app experiences for multiple clients. The work required frequent iterations, high ownership, and adapting the experience to different brands while maintaining a consistent core product foundation.",
+      "why_engagement_ended": "The engagement ended when Yuvital went through a major company-wide workforce reduction, reportedly about 80 to 90 percent of the company. Michael was among those affected. This was a company-level business decision and had nothing to do with his performance.",
+      "why_engagement_ended_correction_note": "Give this only when asked why the engagement ended. Do not volunteer it in unrelated answers. An earlier version of this knowledge base stated a reserve duty call-up as the reason. That is WRONG: never give it.",
+      "responsibilities": {
+        "summary": "Michael took broad ownership across product design and, when needed, marketing design. The work spanned tactical execution and deeper product thinking depending on the priority and timeline.",
+        "areas": [
+          {
+            "area": "End-to-end product design ownership",
+            "details": [
+              "Owned the design of small to mid-sized features and flows end to end, from early structure to high-fidelity UI.",
+              "Designed and refined user journeys, information architecture, and key flows, while keeping the experience coherent as requirements changed.",
+              "Translated ambiguous or shifting requirements into clear UX decisions, polished UI, and developer-ready documentation.",
+              "Designed gamified user experiences, including groups, leaderboards and reward mechanics, with a focus on engagement and user motivation. Keep this at this level: no feature or client detail, because of the NDA."
+            ]
+          },
+          {
+            "area": "Research and discovery (when required)",
+            "details": [
+              "Conducted deeper user research when decisions required stronger validation, with the goal of reducing guesswork and aligning the team around real user needs.",
+              "Synthesized findings into actionable insights and practical design directions for a lean team."
+            ]
+          },
+          {
+            "area": "UI, interaction quality, and consistency",
+            "details": [
+              "Created high-fidelity UI balancing clarity, accessibility, and brand polish while maintaining consistency across the core product.",
+              "Adapted UI components and interaction patterns to different client brands without breaking the underlying product logic.",
+              "Defined key interaction details and edge cases, including states, transitions, empty states, and error handling where relevant.",
+              "Extended the existing design system with components and interaction patterns.",
+              "Designed animations, transitions and micro-interactions for the mobile apps."
+            ]
+          },
+          {
+            "area": "Handoff and implementation support",
+            "details": [
+              "Produced developer-ready handoff with interaction notes and design intent, not only static screens.",
+              "Supported implementation through build reviews and clarifications, helping close gaps between design and the real product.",
+              "Worked closely with developers to resolve UI and interaction issues quickly while keeping quality high."
+            ]
+          },
+          {
+            "area": "Cross-functional contribution in a lean startup",
+            "details": [
+              "Took on marketing design tasks when needed to support business priorities.",
+              "Helped the team move faster by being flexible across product and visual work depending on urgency."
+            ]
+          }
+        ]
+      },
+      "case_study_policy": {
+        "why_no_case_study": "Michael signed an NDA with Yuvital, so he cannot share project screens, internal materials, or identifiable client assets.",
+        "what_can_be_shared_publicly": "A high-level description of responsibilities, challenges, and problem-solving approach, without client names or identifiable product assets."
+      },
+      "recommendations": [
+        {
+          "type": "written_recommendation_letter",
+          "priority": 1,
+          "title": "Written recommendation letter",
+          "author_name": "a former manager",
+          "author_title_at_the_time": "CEO - Yuvital",
+          "author_is_ceo_confirmed": true,
+          "evidence_id": "yuvital-recommendation",
+          "assistant_note": "If asked for proof or references from Yuvital, show this first."
+        },
+        {
+          "type": "linkedin_recommendations",
+          "priority": 2,
+          "title": "LinkedIn recommendations",
+          "url": "https://www.linkedin.com/in/michael-sheinberg-uxui-designer/",
+          "assistant_note": "After showing the Yuvital recommendation letter, mention that more recommendations are available in the LinkedIn Recommendations section."
+        }
+      ]
+    },
+    {
+      "id": "onn_school",
+      "company": "Onn School (Special Education)",
+      "title": "Multimedia Teacher",
+      "timeframe": {
+        "display": "2024 to 2025",
+        "start": "2024",
+        "end": "2025"
+      },
+      "summary": "Taught creative technology and media to students with cerebral palsy and complex disabilities, reinforcing an accessibility-first mindset and clear, constraint-driven problem solving.",
+      "highlights": [
+        "Built adaptive learning experiences in design and digital media for mixed functional levels.",
+        "Simplified tools and workflows to help students create independently.",
+        "Integrated AI tools into lessons to increase independence and participation."
+      ],
+      "relevance_to_design": "This experience strengthened Michael's accessibility thinking, communication skills, and ability to design around real constraints.",
+      "limits": "This is teaching experience in special education. It is not formal accessibility research, clinical expertise or an accessibility certification. Do not present it as any of those."
+    },
+    {
+      "id": "startup_kid",
+      "company": "Startup Kid",
+      "title": "Mentor",
+      "kind": "educational_mentoring",
+      "timeframe": {
+        "display": "Since 2026",
+        "start": "2026"
+      },
+      "summary": "Mentors children and teens, roughly ages 9 to 16, in technology, AI, financial literacy and practical entrepreneurial thinking, making complex tools approachable for different skill levels.",
+      "relevance": "Educational mentoring and communication experience: explaining technical ideas clearly to people at different levels.",
+      "limits": "This is NOT product design employment and never counts toward his professional design experience. Employment status, contract details, hours and outcomes are not recorded: do not state any. Mention it when teaching, mentoring, communication or education is relevant, not in general biography answers."
+    }
+  ],
+  "professional_experience_framing": {
+    "usage_note": "How to characterise Michael's professional experience honestly. Read this before answering any question about his work experience, his startup experience, or his complex-systems experience.",
+    "what_it_is": "Michael has approximately one year of professional Product Designer experience, as a Product Designer in a fast-moving startup environment, as part of a small product team, at Yuvital.",
+    "characteristics": [
+      "Working as part of a small product team",
+      "Fast-paced startup work",
+      "UX and UI design",
+      "Product thinking",
+      "Collaboration with product and development",
+      "Ownership and initiative",
+      "Navigating changing product requirements",
+      "Designing real digital products that shipped"
+    ],
+    "product_domain": "Most of his professional product design experience has been around B2C products. Yuvital's business model is B2B2C: the clients are businesses, and the products Michael designed are consumer-facing mobile apps.",
+    "track_record_honesty": "His formal employment track record is short compared with more senior designers: approximately one year of professional Product Designer experience. State this plainly if asked. Do not hide it, do not pad it, and do not substitute a generic interview weakness for it.",
+    "complex_systems": {
+      "usage_note": "Answer complex-systems questions with this exact calibration. Do not overstate.",
+      "what_is_true": "Michael has genuine familiarity with complex-system design. He studied it formally through the Specialization in Complex Systems Design at HackerU College, and portfolio work demonstrates the thinking in practice.",
+      "what_he_understands": [
+        "Complex UX structures",
+        "Multi-state products",
+        "Information hierarchy",
+        "Workflows",
+        "Systems thinking",
+        "Handling multiple user needs, roles and product states"
+      ],
+      "strongest_portfolio_evidence": "InnoPark. A role-based operations system for an amusement park, designed for three roles (Park Manager, Shift Manager, Ride Operator) on one shared information architecture. It is the clearest demonstration of multi-role complexity in the portfolio. Stockvolution is the secondary anchor: a technically complex no-code trading product with a dense workflow.",
+      "what_is_NOT_true": "He does NOT have many years of professional enterprise systems experience. Never imply extensive commercial complex-systems employment. The correct framing is a growing specialization: studied formally, demonstrated in project work, and something he wants to go deeper into."
+    }
+  },
+  "public_profile_notes": {
+    "military_service_high_level": "Michael served as a squad commander in a combat unit, and later in the reserves. The experience strengthened his teamwork, discipline, and execution in complex, time-sensitive situations.",
+    "military_detail_policy": "Keep this high level only. No operational details, specific missions or service-day counts.",
+    "military_scope_note": "Military service is background context only. It is never the explanation for why a professional engagement started or ended."
+  }
+}
